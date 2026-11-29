@@ -1,2 +1,17 @@
 # brainkit
-A starter brain for one person on one computer: an Obsidian vault, agent rules and playbooks for dumps, meetings, a CRM and to-dos
+
+A starter brain for one person on one computer. It is a folder of Markdown
+notes, read in Obsidian, with the rules and playbooks an AI agent needs to keep
+it current: a second brain (`me/`, `daily/`, `library/`), a company brain
+(`people/`, `orgs/`, `meetings/`, `company/`) and one to-do list.
+
+People get it from the [guide page](https://files.sudx.io/Ez_DMnE8.html),
+which holds the setup steps and the download. They open the folder in the
+Claude or ChatGPT desktop app and type "set me up".
+
+| Folder | Holds |
+|---|---|
+| [starter/](starter/AGENTS.md) | The folder people download. Its `AGENTS.md` is the rules their agent follows, and `_system/playbooks/` holds one playbook per job |
+| [guide/](guide/Brain-Kit-Guide.html) | The guide page |
+
+[AGENTS.md](AGENTS.md) says how to change and publish both.
