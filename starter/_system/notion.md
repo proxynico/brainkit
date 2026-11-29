@@ -4,12 +4,12 @@ The rules in `AGENTS.md` and the playbooks name the folder's paths. For each kin
 
 ## What each path is
 
-| In the folder | In Notion | Properties besides the title |
+| In the folder | In Notion | Properties besides the title, `Name` |
 |---|---|---|
 | `me/about.md` | The page About me | |
 | `todo.md` | The database To-dos, one row per to-do | `Done` checkbox, `List` select (Mine, Waiting on, Home), `Due` date, `People` relation, `Companies` relation, `Source` text |
-| `people/` | The database People | `Aliases` text, `Company` relation to Companies |
-| `orgs/` | The database Companies | `Kind` select, `Stage` select, `Aliases` text, `Last touch` date |
+| `people/` | The database People | `Aliases` text, comma-separated, `Company` relation to Companies |
+| `orgs/` | The database Companies | `Kind` select and `Stage` select, with the values the Pages rule lists, `Aliases` text, `Last touch` date |
 | `meetings/` | The database Meetings | `Date`, `People` relation, `Companies` relation, `Recording` text |
 | `daily/` | The database Daily, each page titled `YYYY-MM-DD` | `Date` |
 | `weeks/` | The database Weeks | |
@@ -19,26 +19,37 @@ The rules in `AGENTS.md` and the playbooks name the folder's paths. For each kin
 ## How the rules read
 
 - **Shape.** A template's frontmatter keys are the properties above, and `type` is dropped because the database says it. The body keeps the template's headings.
-- **Links.** `[[Name]]` is a mention of that page. A source at the end of a line is a mention of its page, and a to-do's source goes in `Source`.
-- **To-dos.** A section of `todo.md` is a value of `List`. Ticking is `Done`. The owner of a Waiting on row and the people and companies a to-do names go in its relations, so its title holds only what is owed.
+- **Links.** `[[Name]]` is a mention of that page. A mention shows the page's own name, so it replaces the word they used. A source at the end of a line is a mention of its page, and a to-do's source goes in `Source`.
+- **To-dos.** A section of `todo.md` is a value of `List`. Ticking is `Done`. A title reads as its line would in the folder, names included as plain words. Its relations carry the same people and companies, and the company of each person it names, so a company's next step is found by its relation.
 - **People of a company.** The `Company` relation on People lists them, so a company page has no `## People` section.
 - **Last touch.** Each time you add a Timeline line to a company, set `Last touch` to the date of its newest line. The morning playbook reads it.
 - **Done to-dos.** The week playbook leaves done rows in place. Its Done section lists the rows ticked during that week, by when they were last edited.
-- **Reading.** List a database's rows through the connector's query tool. When the connection cannot list rows, say what you could not read, and answer nothing from a partial list.
+- **Reading.** List a database's rows through the connector's query tool, and list To-dos filtered to rows not done, since done rows pile up. When the connection cannot list rows, or a list comes back cut short, say what you could not read.
 - **Other store.** When some notes live in the folder: from Notion, name a folder note by its title in plain text. From a folder note, link a Notion page as `[Name](its URL)`.
 
 ## Building it
 
-Setup creates the page Brain, private, at the top of their workspace. Inside it, it creates the page or database of each kind that lives in Notion, with the properties above and each relation shown on both sides. Then it adds three views:
+Setup creates the page Brain, private, at the top of their workspace. Inside it, it creates the page or database of each kind that lives in Notion, with the properties above and each relation shown on both sides. Then it sets three views. Open and Pipeline are made by changing their database's first view, so each is what opens:
 
-- To-dos, **Open**: rows not done, grouped by `List`, sorted by `Due`.
+- To-dos, **Open**: a table of rows not done, grouped by `List`, sorted by `Due`.
 - Companies, **Pipeline**: a board by `Stage`, for `Kind` customer.
-- Companies, **Check in**: a table sorted by `Last touch`, oldest first.
+- Companies, **Check in**: a second view, a table sorted by `Last touch`, oldest first.
 
 Setup then deletes from the folder the files of the kinds that moved, and writes Brain's link in `_system/store.md`.
 
-**Done when** each kind that lives in Notion has its page or database under Brain, and the three views open.
+**Done when** each kind that lives in Notion has its page or database under Brain, and a fetch of each view shows its filter, grouping and sort.
 
 ## Undo
 
-Git does not reach Notion. The Report of a job that wrote to Notion names every page it created and every page it changed. "Undo that" reverses the last job of this chat: it moves the pages the job created to Trash, and sets each changed page back to how it read before the job, from the page's earlier version. For a page you cannot set back, name it and tell them to open its version history in Notion.
+Git does not reach Notion. Before a job's first write to Notion, note the time. Its Report names every page it created and every page it changed.
+
+"Undo that" reverses the last job that wrote to Notion:
+
+1. Read each changed page as it was at the noted time, through the connector's version tools.
+2. Edit the page back to that: each property the job set, and each line it added, changed or removed. Leave what they changed themselves since.
+3. Keep a daily note the job created, with its dump text, and remove from it the bold `HH:MM` line of that dump, so the dump can be processed again.
+4. List the other pages the job created and ask them to confirm moving those to Trash.
+
+For a page you cannot read back, name it and tell them to open its version history in Notion.
+
+**Done when** every page the Report named is set back, kept on purpose, in Trash, or named to them.

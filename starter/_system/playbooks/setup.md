@@ -39,10 +39,10 @@ Ask only what their answers leave open, under Approval. Then replace the `setup:
 
 - **Today's daily note**, from its template, with their answers in their words under `## Dump`, below a bold `HH:MM` line with the time now. It is the source of everything else setup writes.
 - **About me** from answers 1, 2, 4, 5 and 6, in their words, with the language named under `## How to work with me`.
-- **One page** for each person and company in answer 3, from its template: the opening line in their words, `kind` as their words show, `stage` only when they said enough to choose, and one Timeline line for anything dated they said.
+- **One page** for each person and company in answer 3, from its template: the opening line in their words, `kind` as their words show, `stage` only when they said enough to choose, what they said is true today under `## Now`, and one Timeline line for anything dated they said.
 - **A to-do** for each thing they said they must do or are waiting for.
 
-Commit what is in the folder as `setup: <their name>'s brain`.
+When the folder is a Git repository, commit as `setup: <their name>'s brain`.
 
 **Done when** `_system/store.md` no longer carries `setup: pending` and every person and company they named has a page.
 

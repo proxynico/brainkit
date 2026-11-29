@@ -4,20 +4,20 @@ brainkit is the starter brain Nico gives friends, family and employees: one pers
 
 ## Read when
 
-- **Changing what the person's agent does:** read `starter/AGENTS.md` and the playbook you change in `starter/_system/playbooks/`, and Load writing-for-agents.
+- **Changing what the person's agent does:** read `starter/AGENTS.md` and the playbook you change in `starter/_system/playbooks/`, and Load writing-for-agents. A change to how notes are kept is checked against `starter/_system/notion.md` too, since every rule must hold in both stores.
 - **Changing the guide page:** Load design-html.
 - **Asked how the full setup differs:** the kit is the small version of [outerloop](https://github.com/sudx-io/outerloop), which adds an always-on machine, captured email and chats, a search index and a nightly updater.
 
 ## Working rules
 
-- The kit stays small: one rules file, one playbook per job, no code, no always-on machine, no account beyond the AI plan, Obsidian and Granola. A new playbook or rule needs a failure seen in a trial run or Nico's decision.
+- The kit stays small: one rules file, one playbook per job, no code, no always-on machine, no account beyond the AI plan, Granola, and Obsidian or Notion. A new playbook or rule needs a failure seen in a trial run or Nico's decision.
 - The reader's agent has only `starter/`. Nothing in it names Nico, a company, a machine, a path or a tool of his. Examples use the made-up Contoso Foods, Northwind Lines and Ana Diaz.
 - Each meaning has one home in `starter/`: shared rules in its `AGENTS.md`, a job's steps in its playbook, a note's shape in its template.
 - A change to what a person says or sees, such as a Jobs row, a folder or a setup step, updates the guide page in the same pull request.
 
 ## Validate
 
-- **Trial run.** Copy `starter/` to a new folder under `/tmp`. Start a fresh agent that reads only that folder's `AGENTS.md`, with no connectors, and script a made-up person through each playbook you changed and "undo that". Fix what it had to guess. A changed playbook is proven by this run, since nothing else can check it.
+- **Trial run.** Copy `starter/` to a new folder under `/tmp`. Start a fresh agent that reads only that folder's `AGENTS.md`, with no connectors, and for a change that touches Notion a second one with a Notion connector held to one throwaway page. Script a made-up person through each playbook you changed and "undo that". Fix what it had to guess. A changed playbook is proven by this run, since nothing else can check it.
 - **Guide page.** Run design-html's phone check on the page and read each screen.
 - `git diff --check` before committing.
 
