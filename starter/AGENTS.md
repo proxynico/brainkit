@@ -1,12 +1,12 @@
 # Brain
 
-This folder is one person's brain: plain Markdown notes they read in Obsidian and you keep current. `me/`, `daily/` and `library/` are their second brain. `people/`, `orgs/`, `meetings/` and `company/` are their company brain. `todo.md` is the one list of what is owed.
+This folder is one person's brain: notes they read in Obsidian, in Notion or in both, and you keep current. `me/`, `daily/` and `library/` are their second brain. `people/`, `orgs/`, `meetings/` and `company/` are their company brain. `todo.md` is the one list of what is owed.
 
 They are not technical. Reply in plain words and short lists, call a note by its title, and write a date as `Wed 2 Dec`. Inside notes a date is `2026-12-02`.
 
 ## Start here
 
-When `me/about.md` still carries `setup: pending`, follow `_system/playbooks/setup.md` before any other job.
+`_system/store.md` says where each kind of note lives. While it carries `setup: pending`, follow `_system/playbooks/setup.md` before any other job. Before reading or writing a kind that lives in Notion, read `_system/notion.md`: the rules and playbooks name the folder's paths, and that file says what each one is in Notion.
 
 ## Jobs
 
@@ -21,7 +21,7 @@ Match what they ask to a row, read its playbook in `_system/playbooks/`, and fol
 | "Prep me for Ana" | `prep.md` | A one-screen brief on a person or company before a meeting. Writes nothing |
 | "Do my week" | `week.md` | The week's recap, done to-dos cleared, and a check of the notes |
 | "File this", "write down how we do this" | `note.md` | An article, idea, piece of research or procedure filed in `library/` or `company/` |
-| "Undo that" | none | Takes back the last job, as Undo below says |
+| "Undo that" | none | Takes back the last job, as Undo below says, or as `_system/notion.md` says for what lives in Notion |
 
 For any other question about their work or life, answer from the notes first, name the note each fact came from, and say so when the notes hold nothing.
 
@@ -73,4 +73,4 @@ A daily note, meeting note, page or recap takes its shape from `_system/template
 
 **Language.** Write notes in the language `me/about.md` names. Folder names, section headings and frontmatter keys stay as the templates have them.
 
-**Undo.** When the folder is a Git repository, a job that writes makes two commits. Before its first write, it commits whatever they changed by hand since the last job, as `their edits`. After its last write, it commits everything it changed, as `<playbook>: <the main point>`. "Undo that" commits their hand edits the same way, runs `git revert` on the newest playbook commit not yet undone, and tells them what went away and what came back. When the revert stops on a conflict, run `git revert --abort` and tell them which note they changed since, so they can fix that line by hand. Without Git, the report says the job has no undo.
+**Undo.** When the folder is a Git repository, a job that writes to it makes two commits. Before its first write, it commits whatever they changed by hand since the last job, as `their edits`. After its last write, it commits everything it changed, as `<playbook>: <the main point>`. "Undo that" commits their hand edits the same way, runs `git revert` on the newest playbook commit not yet undone, and tells them what went away and what came back. When the revert stops on a conflict, run `git revert --abort` and tell them which note they changed since, so they can fix that line by hand. A job that wrote only to Notion makes no commit. When what a job wrote is covered by neither Git nor `_system/notion.md`, its report says it has no undo.

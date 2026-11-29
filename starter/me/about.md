@@ -1,6 +1,5 @@
 ---
 type: me
-setup: pending
 ---
 # About me
 
