@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brain Kit</title>
+<link rel="icon" href="https://files.sudx.io/icons/default.svg">
+<link rel="apple-touch-icon" href="https://files.sudx.io/icons/default-180.png">
+<style>
+:root{--bg:var(--background,#000);--fg:var(--foreground,#fff);--mute:var(--muted-foreground,#8e8e93);--line:var(--border,rgb(255 255 255 / 12%));--orange:#ff9f0a;--green:#30d158;--yellow:#ffd60a;--red:#ff453a;--gray:#636366}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.4 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;font-variant-numeric:tabular-nums;-webkit-text-size-adjust:100%}
+main{max-width:40rem;margin:0 auto;padding:18px 14px 40px}
+h1{font-size:22px;font-weight:600;margin:0 0 4px}
+h2{font-size:15px;font-weight:600;margin:20px 0 8px}
+p{margin:0 0 8px}
+a{color:var(--orange)}
+.sub{color:var(--mute);font-size:12px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 10px}
+.nums b{display:block;font-size:26px;font-weight:600}
+.nums span{color:var(--mute);font-size:11px}
+svg{display:block;width:100%;height:auto}
+svg text{fill:var(--fg);font:12px -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+svg .m{fill:var(--mute);font-size:10.5px}
+svg .b{fill:none;stroke:var(--line);stroke-width:1}
+svg .o{fill:none;stroke:var(--orange);stroke-width:1.5}
+svg .a{stroke:var(--mute);stroke-width:1;fill:none}
+.get{display:block;margin:12px 0 4px;padding:11px 12px;border-left:2px solid var(--orange);border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-right:1px solid var(--line);color:var(--fg);text-decoration:none;font-weight:600}
+.get span{float:right;color:var(--orange)}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:flex;gap:10px;padding:6px 0;border-top:1px solid var(--line);font-size:13px;align-items:baseline}
+.rows li:last-child{border-bottom:1px solid var(--line)}
+.rows b{font-weight:600}
+.rows .n{flex:0 0 20px;color:var(--orange);font-weight:600}
+.rows .d{flex:1;min-width:0}
+.rows .d small{display:block;color:var(--mute);font-size:12px}
+.rows .v{flex:0 0 auto;color:var(--mute);font-size:12px;text-align:right}
+.chat{border:1px solid var(--line);border-radius:10px;padding:10px;margin:10px 0}
+.chat div{max-width:86%;padding:7px 10px;border-radius:12px;font-size:13px;margin:0 0 6px}
+.chat .me{margin-left:auto;background:var(--orange);color:#000}
+.chat .ai{border:1px solid var(--line)}
+.chat .ai:last-child,.chat .me:last-child{margin-bottom:0}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+.tiles div{border:1px solid var(--line);border-radius:8px;padding:8px 9px;font-size:12px;color:var(--mute)}
+.tiles b{display:block;color:var(--fg);font-size:13px;font-weight:600;margin-bottom:2px}
+.tiles .w{grid-column:1/-1}
+.grp{color:var(--mute);font-size:11px;margin:10px 0 5px}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px}
+details{margin:8px 0 0;font-size:12px;color:var(--mute)}
+summary{cursor:pointer}
+details a{color:var(--mute)}
+code{font:12px ui-monospace,SFMono-Regular,Menlo,monospace}
+</style>
+</head>
+<body>
+<main>
+<h1>Brain Kit</h1>
+<p class="sub">A folder of notes that your AI keeps for you. You talk, it files.</p>
+
+<div class="nums">
+  <div><b>30 min</b><span>to set up, once</span></div>
+  <div><b>4</b><span>apps to install</span></div>
+  <div><b>7</b><span>things to say</span></div>
+</div>
+
+<svg viewBox="0 0 362 150" role="img" aria-label="You talk, Granola records, your AI sorts it, and the notes, to-dos and pages for people and companies are updated">
+  <rect class="b" x="1" y="10" width="78" height="44" rx="6"/><text x="40" y="29" text-anchor="middle">You talk</text><text class="m" x="40" y="44" text-anchor="middle">or type</text>
+  <rect class="b" x="101" y="10" width="78" height="44" rx="6"/><text x="140" y="29" text-anchor="middle">Granola</text><text class="m" x="140" y="44" text-anchor="middle">records it</text>
+  <rect class="o" x="201" y="10" width="78" height="44" rx="6"/><text x="240" y="29" text-anchor="middle">Your AI</text><text class="m" x="240" y="44" text-anchor="middle">sorts it</text>
+  <path class="a" d="M79 32h18m-5-4 5 4-5 4M179 32h18m-5-4 5 4-5 4"/>
+  <path class="a" d="M240 54v18M60 72h242M60 72v14m-4-5 4 5 4-5M181 72v14m-4-5 4 5 4-5M302 72v14m-4-5 4 5 4-5"/>
+  <rect class="b" x="1" y="90" width="118" height="50" rx="6"/><text x="60" y="111" text-anchor="middle">Daily notes</text><text class="m" x="60" y="127" text-anchor="middle">your journal</text>
+  <rect class="b" x="122" y="90" width="118" height="50" rx="6"/><text x="181" y="111" text-anchor="middle">To-dos</text><text class="m" x="181" y="127" text-anchor="middle">yours and theirs</text>
+  <rect class="b" x="243" y="90" width="118" height="50" rx="6"/><text x="302" y="111" text-anchor="middle">People, companies</text><text class="m" x="302" y="127" text-anchor="middle">one page each</text>
+</svg>
+
+<a class="get" href="https://files.sudx.io/7BFMO0mF.zip">Download Brain Kit <span>brainkit.zip</span></a>
+<p class="sub">Everything stays in one folder on your computer, as plain text files you can read without any app.</p>
+
+<h2>What you need</h2>
+<ul class="rows">
+  <li><span class="d"><b>Claude or ChatGPT</b><small>A paid plan and the desktop app. One is enough.</small></span><span class="v">about $20 a month</span></li>
+  <li><span class="d"><b>Obsidian</b><small>Where you read your notes. obsidian.md</small></span><span class="v">free</span></li>
+  <li><span class="d"><b>Granola</b><small>Records what you say, on computer and phone. granola.ai</small></span><span class="v">free, or $14 a month</span></li>
+  <li><span class="d"><b>Brain Kit</b><small>The folder you download above.</small></span><span class="v">free</span></li>
+</ul>
+<details><summary>Free or paid Granola, and where these figures come from</summary>
+<p>On Granola's free plan your AI reads Granola's own summary of each recording, for the last 30 days. On the Business plan, $14 a user a month, it reads every word you said, which makes a better dump. Start free. Sources, read 29 Nov 2026: <a href="https://docs.granola.ai/help-center/sharing/integrations/mcp" target="_blank" rel="noopener noreferrer">Granola's connector guide</a>, <a href="https://www.granola.ai/blog/granola-mcp-claude-chatgpt-cursor" target="_blank" rel="noopener noreferrer">Granola's plan table</a>, <a href="https://claude.com/pricing" target="_blank" rel="noopener noreferrer">Claude pricing</a>, <a href="https://chatgpt.com/pricing" target="_blank" rel="noopener noreferrer">ChatGPT pricing</a>. Prices change, so check them before you pay.</p></details>
+
+<h2>Set it up</h2>
+<ul class="rows">
+  <li><span class="n">1</span><span class="d"><b>Put the folder in Documents</b><small>Download Brain Kit, unzip it, and move the <code>brainkit</code> folder into Documents.</small></span></li>
+  <li><span class="n">2</span><span class="d"><b>Open it in Obsidian</b><small>Install Obsidian, choose "Open folder as vault", and pick the folder.</small></span></li>
+  <li><span class="n">3</span><span class="d"><b>Open it in your AI app</b><small>Claude: open the Code tab, choose "Open folder", pick the folder. ChatGPT: switch to Codex and open the folder.</small></span></li>
+  <li><span class="n">4</span><span class="d"><b>Connect Granola</b><small>Install Granola on your computer and your phone. Then, in Claude: Settings, Connectors, Granola, Connect. In ChatGPT: Settings, search Granola, connect.</small></span></li>
+  <li><span class="n">5</span><span class="d"><b>Type "set me up"</b><small>Your AI asks six questions and builds your brain from the answers.</small></span></li>
+</ul>
+
+<div class="chat" aria-label="Example of the first chat">
+  <div class="me">set me up</div>
+  <div class="ai">Six questions. Answer in any order, skip any. 1. Your name, and the language you want your notes in…</div>
+  <div class="me">Marta. English. I run a small company that sells baking supplies…</div>
+  <div class="ai">Done. You have a page about you, three companies and two people. Record your first dump now.</div>
+</div>
+<details><summary>If a menu looks different</summary>
+<p>The apps move their menus between versions. In either app, look for the option that opens a folder on your computer, and pick <code>brainkit</code>. If your AI does not react to "set me up", type "Read AGENTS.md and set me up". The Code tab and Codex were built for programmers, but they are the parts of each app that can read and write a folder. Sources, read 29 Nov 2026: <a href="https://code.claude.com/docs/en/desktop-quickstart" target="_blank" rel="noopener noreferrer">Claude desktop quickstart</a>, <a href="https://developers.openai.com/codex/agent-configuration/agents-md" target="_blank" rel="noopener noreferrer">OpenAI's guide to AGENTS.md</a>. The ChatGPT menu wording comes from other people's guides, not from OpenAI.</p></details>
+
+<h2>What to say</h2>
+<div class="tiles">
+  <div><b>"Process my dump"</b>Your recording goes into today's note. To-dos and facts go where they belong.</div>
+  <div><b>"Process my meetings"</b>Each recorded meeting becomes a note, with its to-dos.</div>
+  <div><b>"What's on today?"</b>Your focus, what is due, who you wait on, who to check in with.</div>
+  <div><b>"Prep me for Ana"</b>One screen on a person or company before you meet.</div>
+  <div><b>"Do my week"</b>The week's recap. Done to-dos are cleared.</div>
+  <div><b>"File this"</b>Keeps an article, an idea, or how your company does something.</div>
+  <div class="w"><b>"Undo that"</b>Takes back the last thing your AI wrote.</div>
+</div>
+
+<h2>A day with it</h2>
+<svg viewBox="0 0 362 96" role="img" aria-label="Morning: ask what's on today. During the day: record meetings and one dump. Evening: process them. Friday: do my week.">
+  <path class="a" d="M20 22h322"/>
+  <circle cx="20" cy="22" r="4" fill="var(--orange)"/><circle cx="127" cy="22" r="4" fill="var(--orange)"/><circle cx="234" cy="22" r="4" fill="var(--orange)"/><circle cx="342" cy="22" r="4" fill="var(--orange)"/>
+  <text x="2" y="46">Morning</text><text class="m" x="2" y="62">"What's on</text><text class="m" x="2" y="76">today?"</text>
+  <text x="96" y="46">During the day</text><text class="m" x="96" y="62">Record meetings</text><text class="m" x="96" y="76">and one dump</text>
+  <text x="208" y="46">Evening</text><text class="m" x="208" y="62">"Process my dump"</text><text class="m" x="208" y="76">and "my meetings"</text>
+  <text x="360" y="46" text-anchor="end">Friday</text><text class="m" x="360" y="62" text-anchor="end">"Do my</text><text class="m" x="360" y="76" text-anchor="end">week"</text>
+</svg>
+<p class="sub">A dump is five minutes of talking: what happened, what you owe, what worries you. In Granola, start a new note and title it "Dump".</p>
+
+<h2>What is in the folder</h2>
+<p class="grp"><span class="dot" style="background:var(--orange)"></span>Second brain: you</p>
+<div class="tiles">
+  <div><b>me</b>Who you are and what you want.</div>
+  <div><b>daily</b>One note a day: focus and dump.</div>
+  <div class="w"><b>library</b>Articles, ideas and research you keep.</div>
+</div>
+<p class="grp"><span class="dot" style="background:var(--green)"></span>Company brain: your work</p>
+<div class="tiles">
+  <div><b>people</b>One page per person.</div>
+  <div><b>orgs</b>One page per company. This is your CRM.</div>
+  <div><b>meetings</b>One note per meeting.</div>
+  <div><b>company</b>How your company works: prices, terms, rules.</div>
+</div>
+<p class="grp"><span class="dot" style="background:var(--gray)"></span>Both</p>
+<div class="tiles">
+  <div><b>todo</b>Every to-do: yours, what others owe you, home.</div>
+  <div><b>weeks</b>One recap per week.</div>
+</div>
+<p class="sub" style="margin-top:8px">Folders appear as they fill. A company's next step is its first open to-do, so the CRM and the to-do list never disagree.</p>
+
+<h2>Good to know</h2>
+<ul class="rows">
+  <li><span class="d"><b>It asks before it writes</b><small>You get one short list of changes and say yes.</small></span></li>
+  <li><span class="d"><b>Personal stays personal</b><small>Health, family and feelings stay in your daily note, never on a work page.</small></span></li>
+  <li><span class="d"><b>Your AI company sees what it reads</b><small>Notes it opens are sent to Claude or ChatGPT. Keep passwords and card numbers out of notes.</small></span></li>
+  <li><span class="d"><b>Back up the folder</b><small>Turn on your computer's backup. To read notes on your phone, add Obsidian Sync.</small></span></li>
+</ul>
+</main>
+</body>
+</html>
