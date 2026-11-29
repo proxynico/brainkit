@@ -14,8 +14,8 @@ Draft the recap from the weekly template. It is their own record, so it lists to
 
 - **What happened.** By company, project or part of life, three lines at most each.
 - **Decided.** The week's decisions, one line each.
-- **Done.** The ticked lines of `todo.md`.
-- **Open.** What carries into next week: to-dos due in it, to-dos now overdue, and how many carry no date.
+- **Done.** Every ticked line of `todo.md`, whenever it was ticked.
+- **Open.** As of today: to-dos due in the next seven days, to-dos overdue, and how many carry no date.
 - **Noticed.** At most three things that came up on more than one day of their dumps, each with the days. Leave the section empty when nothing did.
 
 **Done when** every line of the draft names its source.

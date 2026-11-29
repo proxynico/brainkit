@@ -20,7 +20,7 @@ A new note opens with its `type` in frontmatter, then `# Title`. When a note on 
 
 ## 2. Draft
 
-Write the note in their notes language. A read opens with why they kept it, in their words, then three to five lines on what it says. A `company/` note holds what they said or showed you and lists each gap as a question for them. Link every person and company that has a page.
+Write the note in their notes language. A read opens with why they kept it, in their words, then three to five lines on what it says. A `company/` note holds what they said or showed you, and a Call joins the note whose title already covers its subject. Link every person and company that has a page.
 
 **Done when** the draft holds only what the source or they said.
 

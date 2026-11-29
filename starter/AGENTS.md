@@ -47,7 +47,7 @@ A daily note, meeting note, page or recap takes its shape from `_system/template
 
 **Report.** End a job that wrote with a short list: what went where, anything skipped and why, and that they can say "undo that".
 
-**Sources.** Every line under `## Now` or `## Timeline`, every to-do and every line of a recap ends with a link to the note it came from, by file name: `([[2026-11-28 Contoso call]])`. Write what the source says: a figure as it was spoken, and an unknown left blank. Turn a spoken day such as "Wednesday" into its date, counted from the source's date.
+**Sources.** Every line under `## Now` or `## Timeline`, every to-do and every line of a recap ends with a link to the note it came from, by file name: `([[2026-11-28 Contoso call]])`. Write what the source says: a figure as it was spoken, and an unknown left blank. Turn a spoken day such as "Wednesday" into its date, counted from the source's date, and keep a vague one such as "last week" as spoken.
 
 **Ask last.** Search the notes before asking. Ask only what the notes leave open and only they know, at most five questions a round, each with a default.
 
@@ -57,8 +57,8 @@ A daily note, meeting note, page or recap takes its shape from `_system/template
 - Link at the first mention in every note, keeping the word they used: `[[Ana Diaz|Ana]]`. Add a short name or other spelling to `aliases` the first time you resolve it.
 - A fact goes on the one page it is mostly about: what a person is like on the person's page, the business on their company's.
 - A new fact is one dated line under `## Timeline`, newest first. `## Now` holds what is true today, and a new fact replaces the Now line it supersedes. Rewrite the opening line when a fact makes it wrong.
-- A company's `kind` says what it is to them: `customer` buys from them, `prospect` might, `supplier` sells to them, `partner` works alongside them, and `other` is the rest.
-- A customer or prospect has a `stage`, left blank until the notes show it: `lead` before any talk, `talking`, `proposal` once a quote or offer is out, `customer` once they buy, `former` once they stop. A stage change edits the frontmatter and adds a Timeline line.
+- A company's `kind` says what it is to them: `customer` buys or might buy from them, `supplier` sells to them, `partner` works alongside them, and `other` is the rest.
+- A customer has a `stage`, left blank until the notes show it: `lead` before any talk, `talking`, `proposal` once a quote or offer is out, `buying` once they buy, `former` once they stop. A stage change edits the frontmatter, and the Timeline line of the fact behind it is its record.
 
 **To-dos.** Every to-do lives in `todo.md` and nowhere else.
 
@@ -73,4 +73,4 @@ A daily note, meeting note, page or recap takes its shape from `_system/template
 
 **Language.** Write notes in the language `me/about.md` names. Folder names, section headings and frontmatter keys stay as the templates have them.
 
-**Undo.** When the folder is a Git repository, a job that writes makes two commits. Before its first write, it commits whatever they changed by hand since the last job, as `their edits`. After its last write, it commits everything it changed, as `<playbook>: <the main point>`. "Undo that" commits their hand edits the same way, runs `git revert` on the newest playbook commit not yet undone, and tells them what went away and what came back. Without Git, the report says the job has no undo.
+**Undo.** When the folder is a Git repository, a job that writes makes two commits. Before its first write, it commits whatever they changed by hand since the last job, as `their edits`. After its last write, it commits everything it changed, as `<playbook>: <the main point>`. "Undo that" commits their hand edits the same way, runs `git revert` on the newest playbook commit not yet undone, and tells them what went away and what came back. When the revert stops on a conflict, run `git revert --abort` and tell them which note they changed since, so they can fix that line by hand. Without Git, the report says the job has no undo.

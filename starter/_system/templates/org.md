@@ -1,6 +1,6 @@
 ---
 type: org
-kind: prospect
+kind: customer
 stage: proposal
 aliases: [Contoso]
 ---

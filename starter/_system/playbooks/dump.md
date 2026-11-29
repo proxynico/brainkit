@@ -5,7 +5,7 @@ A dump is the person thinking out loud: their journal, personal and work alike. 
 A dump arrives one of three ways:
 
 - **Recorded.** A Granola note whose title starts with "Dump". It is unprocessed when the daily note of its date has no bold `HH:MM` line with its start time under `## Dump`.
-- **Typed.** Text they wrote under `## Dump` in a daily note. It stays where and as they wrote it: skip step 2, and write no dump text in step 5.
+- **Typed.** Text they wrote under `## Dump` in a daily note, with no bold `HH:MM` line above it. It stays as they wrote it: skip step 2, and in step 5 add only the `HH:MM` line above it, with the time now.
 - **In the chat.** Text they paste or dictate after asking you to process it.
 
 ## 1. Fetch
@@ -48,7 +48,7 @@ Send the list under Approval. The cleaned dump itself needs no approval: they re
 
 ## 5. Write
 
-1. **Daily note** for the dump's date, created from its template when missing. Put the Focus items under `## Focus`, replacing what was there. Append the cleaned text under `## Dump`, below a bold `HH:MM` line with the time the recording started, or the time now for a dump from the chat.
+1. **Daily note** for the dump's date, created from its template when missing. Put the Focus items under `## Focus`, replacing what was there. Append the cleaned text under `## Dump`, below a bold `HH:MM` line with the time the recording started, or the time now for a dump from the chat. Commit the daily note alone, as `their edits`, so an undo takes back what was sorted and keeps their words.
 2. **To-dos, pages, calls and about-them items** they approved, each with the daily note as its source.
 
 **Done when** every approved item is written and the Report is sent.

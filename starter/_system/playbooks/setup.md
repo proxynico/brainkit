@@ -26,9 +26,9 @@ Send one numbered message. They answer in any order, typed or dictated, and may 
 
 Ask only what their answers leave open, under Approval, then write:
 
-- **Today's daily note**, from its template, with their answers in their words under `## Dump`. It is the source of everything else setup writes.
+- **Today's daily note**, from its template, with their answers in their words under `## Dump`, below a bold `HH:MM` line with the time now. It is the source of everything else setup writes.
 - `me/about.md` from answers 1, 2, 4, 5 and 6, in their words, with the language named under `## How to work with me` and the `setup: pending` line removed.
-- **One page** for each person and company in answer 3, from its template: the opening line in their words, and one Timeline line for anything dated they said.
+- **One page** for each person and company in answer 3, from its template: the opening line in their words, `kind` as their words show, `stage` only when they said enough to choose, and one Timeline line for anything dated they said.
 - **A to-do** for each thing they said they must do or are waiting for.
 
 Commit as `setup: <their name>'s brain`.

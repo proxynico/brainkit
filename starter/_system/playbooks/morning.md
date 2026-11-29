@@ -7,7 +7,7 @@ Today's list, read from the notes. It writes nothing.
 - `me/about.md` for their morning question.
 - Today's daily note for `## Focus`.
 - `todo.md`.
-- Every page in `orgs/` whose `kind` is customer, prospect, supplier or partner, for its signal below.
+- Every page in `orgs/` whose `kind` is customer, supplier or partner, for its signal below.
 - Today's calendar, when a calendar connector is available.
 - The Granola connector, when there is one, for recordings the dump and meetings playbooks have not processed.
 
@@ -18,8 +18,8 @@ This is the whole CRM: a company's next step comes from `todo.md`, as the To-dos
 | Signal | Say it as | When |
 |---|---|---|
 | Overdue | "overdue" | Its next step is past its due date |
-| No next step | "nothing planned" | It is a customer or prospect and no open to-do links it |
-| Gone quiet | "quiet since" its last touch | Its last touch is older than its limit: 14 days at stage `proposal`, 30 for a `customer`, 21 for any other customer or prospect, 60 for a supplier or partner |
+| No next step | "nothing planned" | It is a customer, no open to-do links it, and its last touch is more than 7 days old |
+| Gone quiet | "quiet since" its last touch | Its last touch is older than its limit: 14 days at stage `proposal`, 30 at `buying`, 21 for any other customer, 60 for a supplier or partner |
 
 A company at stage `former` carries none, and one with no Timeline line cannot go quiet.
 
