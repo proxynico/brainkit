@@ -1,6 +1,6 @@
 # brainkit
 
-brainkit is the starter brain Nico gives friends, family and employees: one person, one computer, one Claude or ChatGPT plan. `starter/` is the folder they download, and `guide/Brain-Kit-Guide.html` is the page that tells them how to set it up. This file is for agents that change the kit. `starter/AGENTS.md` is for the agent of the person who uses it, and neither file's rules apply to the other.
+brainkit is the starter brain Nico gives friends, family and employees: one person, one computer, one ChatGPT (Codex) or Claude plan. `starter/` is the folder they download, and `guide/Brain-Kit-Guide.html` is the page that tells them how to set it up. This file is for agents that change the kit. `starter/AGENTS.md` is for the agent of the person who uses it, and neither file's rules apply to the other.
 
 ## Read when
 
@@ -11,7 +11,7 @@ brainkit is the starter brain Nico gives friends, family and employees: one pers
 ## Working rules
 
 - The kit stays small: one rules file, one playbook per job, no code, no always-on machine, no account beyond the AI plan, Granola, and Obsidian or Notion. A new playbook or rule needs a failure seen in a trial run or Nico's decision.
-- The reader's agent has only `starter/`. Nothing in it names Nico, a company, a machine, a path or a tool of his. Examples use the made-up Contoso Foods, Northwind Lines and Ana Diaz.
+- The reader's agent has only `starter/`. Nothing in it names Nico, a company, a machine, a path or a tool of his. Examples use the made-up Oakridge Foods, Northwind Lines and Sarah Miller.
 - Each meaning has one home in `starter/`: shared rules in its `AGENTS.md`, a job's steps in its playbook, a note's shape in its template.
 - A change to what a person says or sees, such as a Jobs row, a folder or a setup step, updates the guide page in the same pull request.
 

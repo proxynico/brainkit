@@ -3,9 +3,9 @@ type: meeting
 date: 2026-11-28
 recording:
 ---
-# 2026-11-28 Contoso call
+# 2026-11-28 Oakridge call
 
-With: [[Ana Diaz]] ([[Contoso Foods]])
+With: [[Sarah Miller]] ([[Oakridge Foods]])
 
 ## Summary
 
