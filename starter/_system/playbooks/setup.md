@@ -13,7 +13,7 @@ Ask one question, and take the first as the default:
 
 ## 2. Check the tools
 
-- **Notion**, when they chose 1. Look for a Notion connector among your tools. When there is none, give them the steps for their app and wait until it is connected. In Claude: Settings, Connectors, search Notion, Connect. In ChatGPT: Settings, Apps or Connectors, search Notion, Connect.
+- **Notion**, when they chose 1. Look for a Notion connector among your tools. When there is none, give them the steps for their app and wait until it is connected. In Codex (ChatGPT desktop app): Settings, Plugins (or Apps / Connectors), search Notion, Install or Connect. In Claude: Settings, Connectors, search Notion, Connect.
 - **Recordings (optional).** Check silently for a Granola connector. If it is already connected, read the title of their latest note to confirm it works. If not, do not ask them to install it now: tell them they can type or use voice dictation right in this chat, and add Granola anytime later if they want automatic meeting recording.
 - **Undo**, when they chose 2. Check silently whether Git is already available: on a Mac run `xcode-select -p` first (do not run `git` if that fails), and on Windows or Linux run `git --version`. When Git is present and this folder is not yet a repository, run `git init`, set `user.name` to `Brain` and `user.email` to `brain@localhost` for this folder when `git config user.name` prints nothing, and commit every file as `start`. When Git is missing, say nothing about Terminal or installing Git: Undo works automatically through `_system/.undo/`.
 

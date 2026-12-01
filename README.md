@@ -8,7 +8,7 @@ to-do list.
 
 People get it from the [guide page](https://files.sudx.io/Ez_DMnE8.html),
 which holds the setup steps and the download. They open the folder in the
-Claude (or ChatGPT) desktop app and type "set me up".
+Codex (ChatGPT) or Claude desktop app and type "set me up".
 
 | Folder | Holds |
 |---|---|

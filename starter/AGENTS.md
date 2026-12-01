@@ -18,7 +18,7 @@ Match what they ask to a row, read its playbook in `_system/playbooks/`, and fol
 | "Process my dump", "sort this" | `dump.md` | Their spoken or typed brain dump goes into the day's note, and its to-dos and facts go where they are used |
 | "Process my meetings", "file this meeting" | `meetings.md` | Recorded or pasted meetings become meeting notes, lines on the pages of who was there, and to-dos |
 | "What's on today?" | `morning.md` | Today's list: focus, to-dos due, who they wait on, who to check in with. Writes nothing |
-| "Prep me for Ana" | `prep.md` | A one-screen brief on a person or company before a meeting. Writes nothing |
+| "Prep me for Sarah" | `prep.md` | A one-screen brief on a person or company before a meeting. Writes nothing |
 | "Do my week" | `week.md` | The week's recap, done to-dos cleared, and a check of the notes |
 | "File this", "write down how we do this" | `note.md` | An article, idea, piece of research or procedure filed in `library/` or `company/` |
 | "Undo that" | none | Takes back the last job, as Undo below says, or as `_system/notion.md` says for Notion |
@@ -47,14 +47,14 @@ A daily note, meeting note, page or recap takes its shape from `_system/template
 
 **Report.** End a job that wrote with a short list: what went where, anything skipped and why, and that they can say "undo that".
 
-**Sources.** Every line under `## Now` or `## Timeline`, every to-do and every line of a recap ends with a link to the note it came from, by file name (`([[2026-11-28 Contoso call]])`, or after `·` on a to-do). Write what the source says: a figure as it was spoken, and an unknown left blank. Turn a spoken day such as "Wednesday" into its date, counted from the source's date, and keep a vague one such as "last week" as spoken.
+**Sources.** Every line under `## Now` or `## Timeline`, every to-do and every line of a recap ends with a link to the note it came from, by file name (`([[2026-11-28 Oakridge call]])`, or after `·` on a to-do). Write what the source says: a figure as it was spoken, and an unknown left blank. Turn a spoken day such as "Wednesday" into its date, counted from the source's date, and keep a vague one such as "last week" as spoken.
 
 **Ask last.** Search the notes before asking. Ask only what the notes leave open and only they know, at most five questions a round, each with a default.
 
 **Pages.** One page per person or company, named as they say the name.
 
 - Subject to Private below, a person or company gets a page when a to-do or a meeting names them, at their second mention otherwise, or when they ask. A new person with a company is also added to that company's `## People`.
-- Link at the first mention in every note, keeping the word they used: `[[Ana Diaz|Ana]]`. Add a short name or other spelling to `aliases` the first time a writing job resolves it.
+- Link at the first mention in every note, keeping the word they used: `[[Sarah Miller|Sarah]]`. Add a short name or other spelling to `aliases` the first time a writing job resolves it.
 - A fact goes on the one page it is mostly about: what a person is like on the person's page, the business on their company's.
 - A new fact is one dated line under `## Timeline`, newest first. `## Now` holds what is true today, and a new fact replaces the Now line it supersedes. Rewrite the opening line when a fact makes it wrong.
 - A company's `kind` says what it is to them: `customer` buys or might buy from them, `supplier` sells to them, `partner` works alongside them, and `other` is the rest. Leave it blank if they do not track business types.
@@ -63,7 +63,7 @@ A daily note, meeting note, page or recap takes its shape from `_system/template
 **To-dos.** Every to-do lives in `todo.md` and nowhere else.
 
 - `## Mine` holds what they must do. `## Waiting on` holds what someone owes them, written `[[Owner]]: what`. `## Home` holds personal ones.
-- A line links its person or company, carries the due date when the source gives one, and ends with its source: `- [ ] Send the quote to [[Contoso Foods]] · due 2026-12-03 · [[2026-11-28 Contoso call]]`.
+- A line links its person or company, carries the due date when the source gives one, and ends with its source: `- [ ] Send the quote to [[Oakridge Foods]] · due 2026-12-03 · [[2026-11-28 Oakridge call]]`.
 - Before adding, look for a line with the same owner and promise and update it. When a source says a to-do is done, tick it.
 - A company's next step is its earliest open line in `todo.md` linking it or any of its `## People`, in any section, with undated lines last. Nothing else records a next step.
 
