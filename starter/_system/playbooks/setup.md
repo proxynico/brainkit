@@ -1,55 +1,60 @@
 # Setup
 
-Turns the empty starter into this person's brain, in one sitting of about 15 minutes.
+Turns the empty starter into this person's brain, in one short sitting of about 10 to 15 minutes.
 
 ## 1. Choose where the notes live
 
 Ask one question, and take the first as the default:
 
-1. **Obsidian.** Notes are files in this folder, on this computer.
-2. **Notion.** Notes are pages online, readable on a phone, with tables and boards for companies and to-dos.
-3. **Both.** To-dos, people and companies in Notion, everything else in Obsidian.
+1. **Notion (recommended).** Your notes live online, so you can read them on your phone and computer, with tables for to-dos and contacts.
+2. **Obsidian.** Your notes stay as files in this folder on this computer.
 
 **Done when** they have chosen.
 
 ## 2. Check the tools
 
-- **Notion**, when they chose 2 or 3. Look for a Notion connector among your tools. When there is none, give them the steps for both apps and wait until it is connected. In Claude: Settings, Connectors, search Notion, Connect. In ChatGPT: Settings, search Notion, connect.
-- **Recordings.** Look for a Granola connector and read the title of their latest note with it. When there is none, give them the same steps with Granola in place of Notion. Setup carries on without it.
-- **Undo**, when they chose 1 or 3. On a Mac run `xcode-select -p`; on any other computer run `git --version`. When Git is there and the folder is not yet a repository, run `git init`, set `user.name` to `Brain` and `user.email` to `brain@localhost` for this folder when `git config user.name` prints nothing, and commit every file as `start`. When Git is missing, tell them how to add it and carry on. On a Mac, they open Terminal, run `xcode-select --install` and click Install. On Windows, they install Git for Windows from git-scm.com.
+- **Notion**, when they chose 1. Look for a Notion connector among your tools. When there is none, give them the steps for their app and wait until it is connected. In Claude: Settings, Connectors, search Notion, Connect. In ChatGPT: Settings, Apps or Connectors, search Notion, Connect.
+- **Recordings (optional).** Check silently for a Granola connector. If it is already connected, read the title of their latest note to confirm it works. If not, do not ask them to install it now: tell them they can type or use voice dictation right in this chat, and add Granola anytime later if they want automatic meeting recording.
+- **Undo**, when they chose 2. Check silently whether Git is already available: on a Mac run `xcode-select -p` first (do not run `git` if that fails), and on Windows or Linux run `git --version`. When Git is present and this folder is not yet a repository, run `git init`, set `user.name` to `Brain` and `user.email` to `brain@localhost` for this folder when `git config user.name` prints nothing, and commit every file as `start`. When Git is missing, say nothing about Terminal or installing Git: Undo works automatically through `_system/.undo/`.
 
-**Done when** Notion is connected if they chose it, and you can tell them which of recordings and undo work today.
+**Done when** Notion is connected if they chose it, and you know whether Granola is connected.
 
-## 3. Interview
+## 3. Quick intro
 
-Send one numbered message. They answer in any order, typed or dictated, and may skip any question:
+Send one short numbered message. Tell them they can type or tap their mic and talk, in any order, and skip anything:
 
-1. Your name, and the language you want your notes in.
-2. What you do: your company and your role, or what fills your days.
-3. The five to ten people and companies you deal with most, each with one line on who they are to you.
-4. What you want from this year, at work and at home.
-5. The question you most want answered each morning, such as "who am I forgetting to follow up with?"
-6. How you like to be worked with: short or detailed, blunt or gentle.
+1. Your name, the language you want your notes in, and whether this brain is for work, personal life, or both.
+2. What fills your days, and the people (and companies, if for work) you deal with most, with a few words on each.
+3. What you most want to stay on top of right now, and how you like replies (short or detailed).
 
-**Done when** each question has an answer or was skipped.
+**Done when** they have replied to the intro.
 
 ## 4. Write
 
-Ask only what their answers leave open, under Approval. Then replace the `setup: pending` line of `_system/store.md` with one line per kind of note, saying whether it lives in this folder or in Notion. When any kind lives in Notion, build it as `_system/notion.md` says. Then write:
+Ask only what their answers leave open, under Approval, and list everything you will create. Wait for their yes.
 
-- **Today's daily note**, from its template, with their answers in their words under `## Dump`, below a bold `HH:MM` line with the time now. It is the source of everything else setup writes.
-- **About me** from answers 1, 2, 4, 5 and 6, in their words, with the language named under `## How to work with me`.
-- **One page** for each person and company in answer 3, from its template: the opening line in their words, `kind` as their words show, `stage` only when they said enough to choose, what they said is true today under `## Now`, and one Timeline line for anything dated they said.
+Then replace `setup: pending` in `_system/store.md` with `store: notion` or `store: obsidian`. When `store: notion`, build Brain as `_system/notion.md` says. Then write:
+
+- **Today's daily note**, from its template, with their intro in their words under `## Dump`, below a bold `HH:MM` line with the time now. It is the source of everything else setup writes.
+- **About me** from their answers, in their words, with the language named under `## How to work with me`.
+- **One page** for each person and company they named, from its template: the opening line in their words, `kind` and `stage` only when they track business relationships and said enough to choose, what they said is true today under `## Now`, and one Timeline line for anything dated they said.
 - **A to-do** for each thing they said they must do or are waiting for.
 
-When the folder is a Git repository, commit as `setup: <their name>'s brain`.
+When notes live in this folder and it is a Git repository, commit as `setup: <their name>'s brain`.
 
-**Done when** `_system/store.md` no longer carries `setup: pending` and every person and company they named has a page.
+**Done when** `_system/store.md` no longer carries `setup: pending`, Brain is built if in Notion, and every person and company they named has a page.
 
 ## 5. Show them
 
-Reply with what now exists and where to open it, what they can say (the first and third columns of the Jobs table in `AGENTS.md`, without the setup row), and the habit that keeps the brain alive: one dump a day, "process my dump" and "process my meetings" at the end of the day, and "do my week" on Friday.
+Reply with:
 
-Then ask for their first dump now: five minutes on what happened, what they owe and what worries them. When recordings work, they start a new note in Granola, title it "Dump" and talk. Until then, they type or dictate it into this chat.
+- Where to open their brain (the Notion link to Brain, or Obsidian).
+- Three starter things they can say right away:
+  - **"Process my dump"** (or just type/dictate thoughts and say **"Sort this"**)
+  - **"What's on today?"**
+  - **"Prep me for [name]"**
+- A one-line note that they can also say **"Process my meetings"**, **"Do my week"**, **"File this"**, or **"Undo that"**.
 
-**Done when** they have the list of things to say and know how to give a dump.
+Then invite them to try a 2-minute dump right now: what is on their mind today, what they owe, and what they are waiting on. When Granola is connected, mention they can also start a Granola note titled "Dump" and talk.
+
+**Done when** they have where to open their brain, the three starter prompts, and the invite for their first dump.

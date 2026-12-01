@@ -1,5 +1,5 @@
 ---
-type: org
+type: company
 kind: customer
 stage: proposal
 aliases: [Contoso]

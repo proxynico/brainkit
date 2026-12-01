@@ -48,7 +48,7 @@ Send the list under Approval. The cleaned dump itself needs no approval: they re
 
 ## 5. Write
 
-1. **Daily note** for the dump's date, created from its template when missing. Put the Focus items under `## Focus`, replacing what was there. Append the cleaned text under `## Dump`, below a bold `HH:MM` line with the time the recording started, or the time now for a dump from the chat. Commit the daily note alone, as `their edits`, so an undo takes back what was sorted and keeps their words.
+1. **Daily note** for the dump's date, created from its template when missing. Append the cleaned text under `## Dump`, below a bold `HH:MM` line with the time the recording started, or the time now for a dump from the chat. When notes live in this folder, preserve their words first: with Git, commit the daily note alone as `their edits`; without Git, take the `_system/.undo/` backup after appending the dump, so an undo keeps their words and takes back only what was sorted. Then put any Focus items under `## Focus`, replacing what was there.
 2. **To-dos, pages, calls and about-them items** they approved, each with the daily note as its source.
 
 **Done when** every approved item is written and the Report is sent.

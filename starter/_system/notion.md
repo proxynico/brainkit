@@ -1,6 +1,6 @@
 # Notes in Notion
 
-The rules in `AGENTS.md` and the playbooks name the folder's paths. For each kind of note that `_system/store.md` puts in Notion, read them through this file. Everything sits under one private page named Brain.
+When `_system/store.md` says `store: notion`, every note lives in Notion under one private page named Brain. Read `AGENTS.md` and the playbooks through the table below.
 
 ## What each path is
 
@@ -9,7 +9,7 @@ The rules in `AGENTS.md` and the playbooks name the folder's paths. For each kin
 | `me/about.md` | The page About me | |
 | `todo.md` | The database To-dos, one row per to-do | `Done` checkbox, `List` select (Mine, Waiting on, Home), `Due` date, `People` relation, `Companies` relation, `Source` text |
 | `people/` | The database People | `Aliases` text, comma-separated, `Company` relation to Companies |
-| `orgs/` | The database Companies | `Kind` select and `Stage` select, with the values the Pages rule lists, `Aliases` text, `Last touch` date |
+| `companies/` | The database Companies | `Kind` select and `Stage` select, with the values the Pages rule lists, `Aliases` text, `Last touch` date |
 | `meetings/` | The database Meetings | `Date`, `People` relation, `Companies` relation, `Recording` text |
 | `daily/` | The database Daily, each page titled `YYYY-MM-DD` | `Date` |
 | `weeks/` | The database Weeks | |
@@ -25,19 +25,22 @@ The rules in `AGENTS.md` and the playbooks name the folder's paths. For each kin
 - **Last touch.** Each time you add a Timeline line to a company, set `Last touch` to the date of its newest line. The morning playbook reads it.
 - **Done to-dos.** The week playbook leaves done rows in place. Its Done section lists the rows ticked during that week, by when they were last edited.
 - **Reading.** List a database's rows through the connector's query tool, and list To-dos filtered to rows not done, since done rows pile up. When the connection cannot list rows, or a list comes back cut short, say what you could not read.
-- **Other store.** When some notes live in the folder: from Notion, name a folder note by its title in plain text. From a folder note, link a Notion page as `[Name](its URL)`.
 
 ## Building it
 
-Setup creates the page Brain, private, at the top of their workspace. Inside it, it creates the page or database of each kind that lives in Notion, with the properties above and each relation shown on both sides. Then it sets three views. Open and Pipeline are made by changing their database's first view, so each is what opens:
+Setup creates the page Brain, private, at the top of their workspace. Inside it, it creates each page and database from the table above (skip `Company handbook` if their brain is personal only), with the properties above and each relation shown on both sides.
+
+Then set three views where the connector supports view edits (change the database's first view for Open and Pipeline so each is what opens):
 
 - To-dos, **Open**: a table of rows not done, grouped by `List`, sorted by `Due`.
 - Companies, **Pipeline**: a board by `Stage`, for `Kind` customer.
 - Companies, **Check in**: a second view, a table sorted by `Last touch`, oldest first.
 
-Setup then deletes from the folder the files of the kinds that moved, and writes Brain's link in `_system/store.md`.
+If the connector cannot create or edit a view's filter, grouping or sort, do not stall: note the skipped view in the Report with the one-line setting so they can click it in Notion later.
 
-**Done when** each kind that lives in Notion has its page or database under Brain, and a fetch of each view shows its filter, grouping and sort.
+Setup then deletes `me/about.md` and `todo.md` from this folder, and writes Brain's link in `_system/store.md`.
+
+**Done when** every required page and database exists under Brain, Brain's link is saved in `_system/store.md`, and each view is either verified or named in the Report.
 
 ## Undo
 

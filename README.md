@@ -1,13 +1,14 @@
 # brainkit
 
 A starter brain for one person on one computer. It is a folder with the rules
-and playbooks an AI agent needs to keep a person's notes current, in Obsidian,
-in Notion or in both: a second brain (`me/`, `daily/`, `library/`), a company brain
-(`people/`, `orgs/`, `meetings/`, `company/`) and one to-do list.
+and playbooks an AI agent needs to keep a person's notes current, in Notion
+(recommended) or in Obsidian: a second brain (`me/`, `daily/`, `library/`),
+work and contacts (`people/`, `companies/`, `meetings/`, `company/`), and one
+to-do list.
 
 People get it from the [guide page](https://files.sudx.io/Ez_DMnE8.html),
 which holds the setup steps and the download. They open the folder in the
-Claude or ChatGPT desktop app and type "set me up".
+Claude (or ChatGPT) desktop app and type "set me up".
 
 | Folder | Holds |
 |---|---|
