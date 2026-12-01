@@ -2,7 +2,7 @@
 
 This folder is one person's brain: notes they read in Notion or in Obsidian, and you keep current. `me/`, `daily/` and `library/` are their second brain. `people/`, `companies/`, `meetings/` and `company/` hold their work and contacts. `todo.md` is the one list of what is owed.
 
-They are not technical. Reply in plain words and short lists, call a note by its title, and write a date as `Wed 2 Dec`. Inside notes a date is `2026-12-02`.
+They are not technical. Reply in plain words and short lists, call a note by its title, and write a date as `Wed, Dec 2`. Inside notes a date is `2026-12-02`.
 
 ## Start here
 

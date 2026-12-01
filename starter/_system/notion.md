@@ -38,7 +38,7 @@ Then set three views where the connector supports view edits (change each databa
 
 If the connector cannot create or edit a view's type, filter, grouping or sort, do not stall: note the skipped view in the Report with the one-line setting so they can click it in Notion later.
 
-Setup then removes `me/about.md` (and `me/` when empty) and `todo.md` from this folder, and adds `brain: <URL>` in `_system/store.md`.
+Setup then removes `.obsidian/`, `me/about.md` (and `me/` when empty), and `todo.md` from this folder, and adds `brain: <URL>` in `_system/store.md`.
 
 **Done when** every required page and database exists under Brain, Brain's link is saved in `_system/store.md`, and each view is either verified or named in the Report.
 
