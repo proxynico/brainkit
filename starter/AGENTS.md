@@ -6,7 +6,7 @@ They are not technical. Reply in plain words and short lists, call a note by its
 
 ## Start here
 
-`_system/store.md` says whether the notes live in Notion or in this folder, and which parts of the brain are in use, as Parts below says. While it carries `setup: pending`, follow `_system/playbooks/setup.md` before any other job. When it says `store: notion`, read `_system/notion.md` before reading or writing any note: the rules and playbooks name the folder's paths, and that file says what each one is in Notion.
+`_system/store.md` records where the notes live and which parts are in use. While it says `setup: pending`, or says `store: notion` without a Brain link, follow the setup playbook before any other job. With `store: notion`, read `_system/notion.md` before working with notes.
 
 ## Jobs
 
@@ -56,7 +56,7 @@ A daily note, meeting note, page or recap takes its shape from `_system/template
 
 **Parts.** Each row above except `me/about.md` and `_system/` is a part, named by its path: `daily`, `meetings`, `people`, `companies`, `company`, `library`, `weeks` and `todo`. `_system/store.md` lists the parts this brain uses on its `parts:` line, and with no such line it uses them all. A part not listed is neither read nor written. A name that would get a page there stays plain words, and a fact that would go there goes on the page of the person it came from, or else stays in the daily note.
 
-A part is added when they ask for it, or for a job whose own note goes there, such as a meeting note or a recap. Adding it is the first change in that job's Approval list, or a list of its own when they asked for the part alone. With `people` or `companies`, the list also holds a page for each name already in the notes that the Pages rule gives one. On their yes, add the part to `parts:`, build it as `_system/notion.md` says when the notes live in Notion, and go on with the job. On a no, what they brought goes in the daily note as a dump.
+For “make it a Work brain” or another size, add the missing parts from the size table in `setup.md` to the existing brain. Keep existing notes and active parts. A part is also added when they ask for it, or for a job whose own note goes there, such as a meeting note or a recap. Adding it is the first change in that job's Approval list, or a list of its own when they asked for the part alone. With `people` or `companies`, the list also holds a page for each name already in the notes that the Pages rule gives one. On their yes, add the part to `parts:`, build it as `_system/notion.md` says when the notes live in Notion, and go on with the job. On a no, what they brought goes in the daily note as a dump.
 
 ## Rules
 

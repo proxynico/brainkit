@@ -28,7 +28,9 @@ When `_system/store.md` says `store: notion`, every note lives in Notion under o
 
 ## Building it
 
-Setup creates the page Brain, private, at the top of their workspace. Inside it, it creates About me and the page or database of each part in use, with the properties above. A relation waits until both of its databases exist, and is then created and shown on both sides (`People`, `To-dos`, `Meetings`).
+Use the `brain:` URL in `_system/store.md` whenever it exists. Before the first create, save a unique temporary page name such as `Brain setup <random suffix>` there. Create a private top-level page with that name, save its URL immediately as `brain:`, then rename it Brain. After a lost response, locate that exact temporary name before retrying. If you cannot establish whether it was created, ask for the page link or confirmation that no page exists. For an older partial setup without a name or link, ask which Brain is theirs.
+
+Inspect that page's children before writing. Reuse each existing page, database, property, relation and view; create only what is missing. Build About me and each active part. Add relations when both databases exist and show both sides (`People`, `To-dos`, `Meetings`).
 
 Adding a part later builds its page or database the same way, with the relations to and from it and its views below.
 
@@ -40,7 +42,7 @@ Then set the views of the databases you built, where the connector supports view
 
 If the connector cannot create or edit a view's type, filter, grouping or sort, do not stall: note the skipped view in the Report with the one-line setting so they can click it in Notion later.
 
-Setup then removes `.obsidian/`, `me/about.md` (and `me/` when empty), and `todo.md` from this folder, and adds `brain: <URL>` in `_system/store.md`.
+After checking the online notes, remove unused starter copies of `.obsidian/`, `me/about.md` and `todo.md` from this folder (and `me/` if empty). Keep any files the person changed.
 
 **Done when** About me and the page or database of every part in use exist under Brain, Brain's link is saved in `_system/store.md`, and each view is either verified or named in the Report.
 

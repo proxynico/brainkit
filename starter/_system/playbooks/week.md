@@ -44,4 +44,4 @@ Send the draft recap, then one list under Approval. Each fix is its own numbered
 2. **To-dos.** In the folder, remove only approved, still-ticked items whose completion you verified in that week's recap. In Notion, keep the rows.
 3. **Fixes** they approved.
 
-**Done when** the recap retains every verified completion once and lists cleared in the Report match what you filed.
+**Done when** the recap retains every verified completion once and the Report names what was filed or left unresolved.

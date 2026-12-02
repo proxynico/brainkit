@@ -48,6 +48,6 @@ Send one message under Approval. For a new skill it holds the example or the run
 
 On their yes, write the playbook and its row under Their skills: the phrase with an example in it, as the rows of the Jobs table have, then the file and what it does. A removal deletes both.
 
-This job writes only in this folder, so "undo that" takes it back as Undo says for this folder, wherever the notes live.
+Playbooks and their job rows stay in this folder. Preferences and decisions use their note's store. Follow Undo for the places this job wrote.
 
 **Done when** the playbook and its row are written or removed, and the Report gives the phrase to say.
