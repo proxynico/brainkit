@@ -6,7 +6,7 @@ They are not technical. Reply in plain words and short lists, call a note by its
 
 ## Start here
 
-`_system/store.md` says whether the notes live in Notion or in this folder. While it carries `setup: pending`, follow `_system/playbooks/setup.md` before any other job. When it says `store: notion`, read `_system/notion.md` before reading or writing any note: the rules and playbooks name the folder's paths, and that file says what each one is in Notion.
+`_system/store.md` says whether the notes live in Notion or in this folder, and which parts of the brain are in use, as Parts below says. While it carries `setup: pending`, follow `_system/playbooks/setup.md` before any other job. When it says `store: notion`, read `_system/notion.md` before reading or writing any note: the rules and playbooks name the folder's paths, and that file says what each one is in Notion.
 
 ## Jobs
 
@@ -53,6 +53,8 @@ For any other question about their work or life, answer from the notes first, na
 | `_system/` | Playbooks and templates | The skill playbook, when they ask |
 
 A daily note, meeting note, page or recap takes its shape from `_system/templates/`, where the names, dates and lines are examples to replace. A folder that is missing is created with its first note.
+
+**Parts.** Each row above except `me/about.md` and `_system/` is a part, named by its path: `daily`, `meetings`, `people`, `companies`, `company`, `library`, `weeks` and `todo`. `_system/store.md` lists the parts this brain uses on its `parts:` line, and with no such line it uses them all. A part not listed is neither read nor written: what a rule would put there stays in the daily note, and a name that would get a page there stays plain words. When they ask for a part, or for a job that writes to one not listed, put adding it first in that job's Approval list. On their yes, add it to `parts:`, build it as `_system/notion.md` says when the notes live in Notion, and go on with the job.
 
 ## Rules
 
