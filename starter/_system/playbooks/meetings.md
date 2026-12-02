@@ -19,7 +19,7 @@ For recordings, list the last 14 days through Granola or the window they name. S
 
 For each recorded meeting, read its transcript. When their Granola plan gives no transcript, read Granola's own notes and say in the report that the note came from a summary. Draft a note from the meeting template:
 
-- **Title and date.** Use `YYYY-MM-DD <who or what it was about>`, dated when it started (today if unknown). For a different meeting with an occupied title, add the topic or start time as `HH-MM`, then a number if needed. Keep both notes.
+- **Title and date.** Use `YYYY-MM-DD <who or what it was about>`, dated when it started (today if unknown). Keep a supplied start time beside With. For a different meeting with an occupied title, add the topic or start time as `HH-MM`, then a number if needed. Keep both notes.
 - **With.** Everyone there, each linked to their page and company. Correct each name against the pages and their `aliases`. A name that matches nothing is a question in step 3, with your best reading as its default.
 - **Summary.** Three to five lines: what the meeting was for and where it ended.
 - **Decided.** One line per decision, with who made it.

@@ -24,6 +24,7 @@ Draft the recap from the weekly template. It is their own record, so it lists to
 
 List what needs fixing, each with the fix you propose:
 
+- an earlier recap entry whose source proves it belongs in another week: propose moving it, verify it in the destination recap before removing it from the old week
 - a link that points to no note
 - two pages for the same person or company
 - an opening line or Now line that a newer Timeline line contradicts
