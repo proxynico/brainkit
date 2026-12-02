@@ -21,7 +21,7 @@ Match what they ask to a row, read its playbook in `_system/playbooks/`, and fol
 | "Prep me for Sarah" | `prep.md` | A one-screen brief on a person or company before a meeting. Writes nothing |
 | "Do my week" | `week.md` | The week's recap, done to-dos cleared, and a check of the notes |
 | "File this", "write down how we do this" | `note.md` | An article, idea, piece of research or procedure filed in `library/` or `company/` |
-| "Am I drifting?", "where did my month go?" | `drift.md` | What they said matters, against where the last 30 days went. Writes nothing |
+| "Am I drifting?", "where did my month go?" | `drift.md` | What they said matters, against where the last 30 days went |
 | "What am I not seeing?" | `emerge.md` | What their notes imply and they never said |
 | "Challenge this", "push back on my plan" | `challenge.md` | The case against a plan or a draft, from their own notes. Writes nothing |
 | "Write as me", "draft a reply to Sarah" | `write.md` | A message in their voice, from what the notes hold. Sends nothing |

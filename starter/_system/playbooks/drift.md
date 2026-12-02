@@ -1,6 +1,6 @@
 # Drift
 
-What they said matters, against where the last 30 days went. It writes nothing.
+What they said matters, against where the last 30 days went. It writes nothing until they pick a next step.
 
 ## Read
 
@@ -17,13 +17,13 @@ Group what was done by the person, company or subject it was about, and count fo
 
 One short line each, leaving out any with nothing to show:
 
-- **You said:** each want, in their words.
+- **You said:** each want, in their words, then what `## Focus` named most.
 - **Where the days went:** the three to five subjects with the most, each with its counts.
 - **Said, not moved:** each want with no meeting, to-do or dump line on it, or the little there was.
 - **Moved, not said:** each subject that took many days and that no want covers.
-- **Stuck:** open to-dos more than 30 days old, and Waiting on lines past their due date.
-- **Next:** for each gap, ask them to pick one: drop it, do it this week, or name its next step.
+- **Stuck:** open to-dos whose source is more than 30 days old, and Waiting on lines past their due date.
+- **Next:** for each gap, ask them to pick one: drop it, do it this week, or name its next step. What they pick is written under the To-dos rule, or proposed for `me/about.md` when a want changes, each under Approval.
 
 Name the gap and stop there: no reason why, no score, no praise. When the notes cover fewer than ten of the 30 days, say the picture is thin. End with how many notes you read.
 
-**Done when** every want is under moved or not moved with its counts, and nothing was written.
+**Done when** every want is under moved or not moved with its counts, and nothing was written before they picked.

@@ -28,12 +28,12 @@ Finding none is a result: say so, and never stretch one to have something to sho
 
 ## Reply
 
-At most three, strongest first, each as:
+At most three, strongest first, each as below. The strongest is the one the most notes carry, and the order under Look settles a tie.
 
 - **The idea**, in one plain sentence.
 - **Seen in:** one line per note, with its date and a few of their words.
 - **It could become:** a rule, a to-do, a question to test, or nothing.
 
-Then offer to write the strongest one where it belongs: a rule under the Calls rule, a to-do under the To-dos rule, each under Approval.
+Then offer to write the strongest one where it belongs: a rule under the Calls rule, a to-do under the To-dos rule, each under Approval. A question to test stays in the chat.
 
 **Done when** every finding passed the three checks with its notes named, or you have said there is none.

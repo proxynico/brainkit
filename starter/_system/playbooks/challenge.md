@@ -19,6 +19,6 @@ The case against a plan, a decision or a draft, argued from their own notes befo
 
 Argue to be useful, not to be agreeable: each objection stands unsoftened and without praise beside it. When the notes support the plan, say so and that you found little against it.
 
-When they name someone to argue as, such as "push back as Sarah would", argue from that person's page, their company's and their meetings, and open by saying it is a rehearsal built from the notes and not that person's view.
+When they name someone to argue as, such as "push back as Sarah would", argue from that person's page, their company's and their meetings, in the same reply shape, and open by saying it is a rehearsal built from the notes and not that person's view.
 
 **Done when** each objection names its note or is marked as your own view, and the verdict takes a side.
