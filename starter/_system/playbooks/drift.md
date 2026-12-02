@@ -21,7 +21,7 @@ One short line each, leaving out any with nothing to show:
 - **Where the days went:** the three to five subjects with the most, each with its counts.
 - **Said, not moved:** each want with no meeting, to-do or dump line on it, or the little there was.
 - **Moved, not said:** each subject that took many days and that no want covers.
-- **Stuck:** open to-dos whose source is more than 30 days old, and Waiting on lines past their due date.
+- **Stuck:** open to-dos whose source is more than 14 days old, and Waiting on lines past their due date.
 - **Next:** for each gap, ask them to pick one: drop it, do it this week, or name its next step. What they pick is written under the To-dos rule, or proposed for `me/about.md` when a want changes, each under Approval.
 
 Name the gap and stop there: no reason why, no score, no praise. When the notes cover fewer than ten of the 30 days, say the picture is thin. End with how many notes you read.
