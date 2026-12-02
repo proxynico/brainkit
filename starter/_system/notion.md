@@ -28,7 +28,7 @@ When `_system/store.md` says `store: notion`, every note lives in Notion under o
 
 ## Building it
 
-Setup creates the page Brain, private, at the top of their workspace. Inside it, it creates About me and the page or database of each part in use, with the properties above. A relation is created once both of its databases exist, and shown on both sides (`People`, `To-dos`, `Meetings`).
+Setup creates the page Brain, private, at the top of their workspace. Inside it, it creates About me and the page or database of each part in use, with the properties above. A relation waits until both of its databases exist, and is then created and shown on both sides (`People`, `To-dos`, `Meetings`).
 
 Adding a part later builds its page or database the same way, with the relations to and from it and its views below.
 

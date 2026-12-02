@@ -54,7 +54,9 @@ For any other question about their work or life, answer from the notes first, na
 
 A daily note, meeting note, page or recap takes its shape from `_system/templates/`, where the names, dates and lines are examples to replace. A folder that is missing is created with its first note.
 
-**Parts.** Each row above except `me/about.md` and `_system/` is a part, named by its path: `daily`, `meetings`, `people`, `companies`, `company`, `library`, `weeks` and `todo`. `_system/store.md` lists the parts this brain uses on its `parts:` line, and with no such line it uses them all. A part not listed is neither read nor written: what a rule would put there stays in the daily note, and a name that would get a page there stays plain words. When they ask for a part, or for a job that writes to one not listed, put adding it first in that job's Approval list. On their yes, add it to `parts:`, build it as `_system/notion.md` says when the notes live in Notion, and go on with the job.
+**Parts.** Each row above except `me/about.md` and `_system/` is a part, named by its path: `daily`, `meetings`, `people`, `companies`, `company`, `library`, `weeks` and `todo`. `_system/store.md` lists the parts this brain uses on its `parts:` line, and with no such line it uses them all. A part not listed is neither read nor written. A name that would get a page there stays plain words, and a fact that would go there goes on the page of the person it came from, or else stays in the daily note.
+
+A part is added when they ask for it, or for a job whose own note goes there, such as a meeting note or a recap. Adding it is the first change in that job's Approval list, or a list of its own when they asked for the part alone. With `people` or `companies`, the list also holds a page for each name already in the notes that the Pages rule gives one. On their yes, add the part to `parts:`, build it as `_system/notion.md` says when the notes live in Notion, and go on with the job. On a no, what they brought goes in the daily note as a dump.
 
 ## Rules
 
