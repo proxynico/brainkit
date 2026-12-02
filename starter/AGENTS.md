@@ -85,7 +85,7 @@ For “make it a Work brain” or another size, add the missing parts from the s
 - Update an existing line for the same owner and promise. When the source confirms completion, tick it and add `· done YYYY-MM-DD` before its source link, using the day the work finished. When the day is unknown, leave it undated. Reopening clears the completion date.
 - A company's next step is its earliest open line in `todo.md` linking it or any of its `## People`, in any section, with undated lines last. Nothing else records a next step.
 
-**Calls.** A lasting decision they make, such as "we never deliver without a deposit", is proposed in the approval list as a plain rule in the `company/` note for its subject, created as the note playbook says when missing, or in `me/about.md` when it is personal.
+**Calls.** A lasting decision they make, such as "we never deliver without a deposit", is proposed in the approval list as a plain rule in the `company/` note for its subject, created as the note playbook says when missing, or in `me/about.md` when it is personal. Date the decision when the source gives the day, including a decision made in this chat today. For an existing rule of unknown age, label the date you recorded it.
 
 **Private.** What they say about health, family, friends and feelings stays in the daily note and the weekly recap, and its to-dos go under `## Home`. None of it goes on a work page. A password, card number or ID number goes in no note: tell them to keep it in a password manager.
 

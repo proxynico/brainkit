@@ -4,7 +4,7 @@ One week's recap, the done to-dos cleared, and a check of the notes. A week runs
 
 ## 1. Gather
 
-Read the week's daily notes, meetings and Timeline entries, open and completed to-dos, and the existing recap for that week.
+Read the week's daily notes, meetings, Timeline entries and dated Calls in the handbook and About me. Read open and completed to-dos and the existing recap for that week.
 
 **Done when** you have read every daily note and meeting note of the week.
 
@@ -13,12 +13,12 @@ Read the week's daily notes, meetings and Timeline entries, open and completed t
 Draft the recap from the weekly template. It is their own record, so it lists to-dos in plain lines and may hold what the Private rule keeps off pages:
 
 - **What happened.** By company, project or part of life, three lines at most each.
-- **Decided.** The week's decisions, one line each.
+- **Decided.** Decisions made that week, one line each. An older rule first recorded this week belongs under What happened.
 - **Done.** Keep entries already filed for this week. Add each newly found completion in its Monday–Sunday dates once, with its source. For an undated tick, use a source that says when the work finished or ask. Its due date, original promise and last edit do not date its completion. Leave unresolved ticks in place.
 - **Open.** As of today: to-dos due in the next seven days, to-dos overdue, and how many carry no date.
 - **Noticed.** At most three things that came up on more than one day of their dumps, each with the days. Leave the section empty when nothing did.
 
-**Done when** every line of the draft names its source.
+**Done when** each line links its source, and first mentions link to existing pages under the Pages rule.
 
 ## 3. Check the notes
 
