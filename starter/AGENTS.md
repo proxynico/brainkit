@@ -74,6 +74,7 @@ A part is added when they ask for it, or for a job whose own note goes there, su
 - Link at the first mention in every note, keeping the word they used: `[[Sarah Miller|Sarah]]`. Add a short name or other spelling to `aliases` the first time a writing job resolves it.
 - A fact goes on the one page it is mostly about: what a person is like on the person's page, the business on their company's.
 - A new fact is one dated line under `## Timeline`, newest first. `## Now` holds what is true today, and a new fact replaces the Now line it supersedes. Rewrite the opening line when a fact makes it wrong.
+- Last contact is the latest dated call, meeting or direct correspondence with that person, or with anyone at that company on its behalf. Use the date the exchange happened. Check the linked notes for evidence. News, internal work and planned meetings do not count. Without evidence the date is unknown.
 - A company's `kind` says what it is to them: `customer` buys or might buy from them, `supplier` sells to them, `partner` works alongside them, and `other` is the rest. Leave it blank if they do not track business types.
 - A customer has a `stage`, left blank until the notes show it: `lead` before any talk, `talking`, `proposal` once a quote or offer is out, `buying` once they buy, `former` once they stop. A stage change edits the frontmatter, and the Timeline line of the fact behind it is its record.
 

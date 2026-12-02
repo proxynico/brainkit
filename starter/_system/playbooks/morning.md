@@ -13,7 +13,7 @@ Today's list, read from the notes. It writes nothing.
 
 ## Signals
 
-This is the whole CRM: a company's next step comes from `todo.md`, as the To-dos rule says, and its last touch is the date of its newest Timeline line. Give each company the first signal that applies:
+Use the To-dos rule for the next step and the Pages rule for last contact, including meetings and dated exchanges with the company's people. Give each company the first signal that applies:
 
 | Signal | Say it as | When |
 |---|---|---|
@@ -21,7 +21,7 @@ This is the whole CRM: a company's next step comes from `todo.md`, as the To-dos
 | No next step | "nothing planned" | It is a customer, no open to-do links it or its people, and its last touch is more than 7 days old |
 | Gone quiet | "quiet since" its last touch | Its last touch is older than its limit: 14 days at stage `proposal`, 30 at `buying`, 21 for any other customer, 60 for a supplier or partner |
 
-A company at stage `former` carries none, and one with no Timeline line carries neither No next step nor Gone quiet.
+A former customer carries no signal. An unknown contact date triggers neither No next step nor Gone quiet.
 
 ## Reply
 
