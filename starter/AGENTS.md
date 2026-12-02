@@ -66,7 +66,7 @@ A part is added when they ask for it, or for a job whose own note goes there, su
 
 **Sources.** Every line under `## Now` or `## Timeline`, every to-do and every line of a recap ends with a link to the note it came from, by file name (`([[2026-11-28 Oakridge call]])`, or after `·` on a to-do). Write what the source says: a figure as it was spoken, and an unknown left blank. Turn a spoken day such as "Wednesday" into its date, counted from the source's date, and keep a vague one such as "last week" as spoken.
 
-**Ask last.** Search the notes before asking. Ask only what the notes leave open and only they know, at most five questions a round, each with a default.
+**Ask last.** Search the notes before asking, then their email and calendar when those are connected. Ask only what the notes leave open and only they know, at most five questions a round, each with a default.
 
 **Pages.** One page per person or company, named as they say the name.
 

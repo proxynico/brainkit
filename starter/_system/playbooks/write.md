@@ -4,7 +4,7 @@ A message, reply or update drafted in their voice, from what the notes hold. It 
 
 ## 1. Voice
 
-Read `me/about.md`, under `## How I write`. When it is missing or empty, go on to steps 2 and 3 now, writing short and plain the way their dumps read, and under the draft ask for two or three messages they wrote, pasted here or read from an app through `computer.md`.
+Read `me/about.md`, under `## How I write`. When it is missing or empty, go on to steps 2 and 3 now, writing short and plain the way their dumps read, and under the draft ask for two or three messages they wrote, pasted here or read from an app through `computer.md`. With an email connector, read their last ten sent messages and ask for nothing.
 
 When they give them, describe how they write in four to six lines: length, how they open and sign off, how formal, words they use, words they never use, and the language for each kind of reader. Propose those lines for `## How I write` under Approval, with the draft redone in that voice above the list.
 
