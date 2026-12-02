@@ -76,15 +76,17 @@ code{font:var(--row) var(--mono);color:var(--fg)}
 .tab{position:absolute;appearance:none;margin:0;width:0;height:0;opacity:0}
 .tabs{display:flex;gap:8px;margin-top:var(--section);border-bottom:1px solid var(--line)}
 .tabs label{display:flex;align-items:center;min-height:48px;padding:0 12px;margin-bottom:-1px;border-bottom:2px solid transparent;color:var(--mute);font-size:var(--body);font-weight:500;cursor:pointer}
-#tab-guide:checked~.tabs [for=tab-guide],#tab-ideas:checked~.tabs [for=tab-ideas]{color:var(--fg);border-color:var(--clay)}
-#tab-guide:focus-visible~.tabs [for=tab-guide],#tab-ideas:focus-visible~.tabs [for=tab-ideas]{outline:2px solid var(--clay);outline-offset:2px}
-#tab-guide:checked~#ideas,#tab-ideas:checked~#guide{display:none}
+#tab-guide:checked~.tabs [for=tab-guide],#tab-ideas:checked~.tabs [for=tab-ideas],#tab-more:checked~.tabs [for=tab-more]{color:var(--fg);border-color:var(--clay)}
+#tab-guide:focus-visible~.tabs [for=tab-guide],#tab-ideas:focus-visible~.tabs [for=tab-ideas],#tab-more:focus-visible~.tabs [for=tab-more]{outline:2px solid var(--clay);outline-offset:2px}
+.pane{display:none}
+#tab-guide:checked~#guide,#tab-ideas:checked~#ideas,#tab-more:checked~#more{display:block}
 .asks{display:grid;gap:12px}
 .asks .q{margin:0;color:var(--fg);font-weight:500}
 .asks .q span{display:block}
 .asks .r{margin:8px 0 0;color:var(--mute);font-size:var(--label)}
 .recipe{margin-top:var(--gap)}
-#guide .cols:first-of-type{margin-top:var(--gap)}
+#guide .cols:first-of-type,#more .cols:first-of-type{margin-top:var(--gap)}
+.flow{margin:16px 0}
 </style>
 </head>
 <body>
@@ -130,9 +132,10 @@ code{font:var(--row) var(--mono);color:var(--fg)}
 
 <input class="tab" type="radio" name="tab" id="tab-guide" checked>
 <input class="tab" type="radio" name="tab" id="tab-ideas">
-<div class="tabs"><label for="tab-guide">Guide</label><label for="tab-ideas">Prompt ideas</label></div>
+<input class="tab" type="radio" name="tab" id="tab-more">
+<div class="tabs"><label for="tab-guide">Guide</label><label for="tab-ideas">Prompt ideas</label><label for="tab-more">Go further</label></div>
 
-<div id="guide">
+<div id="guide" class="pane">
 <div class="cols">
   <section>
     <h2>What you need</h2>
@@ -265,7 +268,7 @@ code{font:var(--row) var(--mono);color:var(--fg)}
 </div>
 </div>
 
-<div id="ideas">
+<div id="ideas" class="pane">
 <p class="sub recipe">A good prompt says three things. Copy one below and change the names to yours.</p>
 <div class="tiles three">
   <div><b>1. Who or what</b>Name the person, company, or day.</div>
@@ -306,6 +309,90 @@ code{font:var(--row) var(--mono);color:var(--fg)}
       <div><p class="q"><span>Read my daily notes from this month.</span><span>What keeps coming up, and what am I putting off?</span><span>Suggest one thing to change.</span></p><p class="r">A pattern that is hard to see day to day.</p></div>
       <div><p class="q"><span>Explain this contract in plain words: [paste it].</span><span>What am I agreeing to, and what could cost me money?</span><span>What should I ask before I sign?</span></p><p class="r">The key points and your questions. For anything serious, still ask a lawyer.</p></div>
     </div>
+  </section>
+</div>
+</div>
+<div id="more" class="pane">
+<div class="cols">
+  <section>
+    <h2>Teach it a skill</h2>
+    <p class="sub">A skill is a job you explain once. After that, a short phrase runs it.</p>
+    <figure class="flow">
+      <svg viewBox="0 0 380 56" role="img" aria-labelledby="skill-title skill-desc">
+        <title id="skill-title">How a skill works</title>
+        <desc id="skill-desc">You explain a job once, Codex saves its steps, and from then on a short phrase runs it.</desc>
+        <path class="a" d="M118 28h12m-4-4 4 4-4 4"/>
+        <path class="a" d="M250 28h12m-4-4 4 4-4 4"/>
+        <rect class="b" x="1" y="4" width="114" height="48" rx="8"/>
+        <text x="58" y="33" text-anchor="middle" font-weight="600">Explain once</text>
+        <rect class="o" x="133" y="4" width="114" height="48" rx="8"/>
+        <text x="190" y="33" text-anchor="middle" font-weight="600">Codex saves it</text>
+        <rect class="b" x="265" y="4" width="114" height="48" rx="8"/>
+        <text x="322" y="33" text-anchor="middle" font-weight="600">Say the phrase</text>
+      </svg>
+    </figure>
+    <ul class="rows">
+      <li><span class="d"><b>"Learn this: when I say..."</b><small>Describe the job. Codex shows an example and asks before it saves.</small></span></li>
+      <li><span class="d"><b>"Save that as a skill"</b><small>After you did a job together in the chat. It keeps your corrections.</small></span></li>
+      <li><span class="d"><b>"From now on..."</b><small>Changes a job it already does, like the order of your morning list.</small></span></li>
+      <li><span class="d"><b>"Forget the quote skill"</b><small>Removes one. "Undo that" works on skills too.</small></span></li>
+    </ul>
+    <div class="chat" aria-label="Example of teaching a skill">
+      <div class="me">Learn this: when I say "quote for" and a customer, write a quote from the terms I give you. Friendly, under 120 words, price on its own line.</div>
+      <div class="ai">Example, made up: "Hi Sarah, here is our quote for Oakridge Foods..." Save "Quote for" as a skill?</div>
+      <div class="me">Yes</div>
+      <div class="ai">Saved. Say "quote for" and the customer anytime.</div>
+      <div class="me">quote for Northwind: 50 rye loaves a week at $5</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Let it use your computer</h2>
+    <p class="sub">Codex can look at an app on your screen and click through it. Use it for apps it can't connect to, like WhatsApp or a supplier's website.</p>
+    <ul class="rows">
+      <li><span class="n">1</span><span class="d"><b>Open Settings → Computer use</b><small>In ChatGPT, with <b>Codex</b> selected.</small></span></li>
+      <li><span class="n">2</span><span class="d"><b>Turn on Any App</b><small>It is under <b>Control</b>. Click <b>Install</b>, or flip its switch. On a Mac, allow <b>Screen Recording</b> and <b>Accessibility</b> when asked.</small></span></li>
+      <li><span class="n">3</span><span class="d"><b>Type @Computer and what you want</b><small>Codex asks before it opens each app. Click <b>Allow</b>.</small></span></li>
+    </ul>
+    <div class="chat" aria-label="Example of computer use">
+      <div class="me">@Computer read my WhatsApp chat with Sarah. Which delivery days did we agree?</div>
+      <div class="ai">I opened WhatsApp and read only your chat with Sarah. Agreed: Tuesdays. Still open: Friday at 9.</div>
+      <div class="me">Write her a nice reply saying Friday works.</div>
+      <div class="ai">"Friday at 9 works for us. See you then, Sarah!" A sent message can't be undone. Send it?</div>
+      <div class="me">Yes</div>
+    </div>
+    <details>
+      <summary>If Computer use is missing, or you use Claude</summary>
+      <ul>
+        <li><b>No Computer use in Settings:</b> It is offered in supported countries only, and a work account's admin can switch it off. Paste the text or a screenshot into the chat instead.</li>
+        <li><b>Only Chrome or Excel listed, not Any App:</b> Codex can use those apps but no others.</li>
+        <li><b>Claude instead of Codex:</b> Open <b>Settings → Capabilities</b> and turn on <b>Enable computer use</b>.</li>
+      </ul>
+      <p>Sources, checked Dec 2, 2026: <a href="https://learn.chatgpt.com/docs/computer-use" target="_blank" rel="noopener noreferrer">ChatGPT computer use guide</a>, <a href="https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork" target="_blank" rel="noopener noreferrer">Claude computer use guide</a>. Menu wording can shift between updates.</p>
+    </details>
+  </section>
+</div>
+
+<div class="cols">
+  <section>
+    <h2>Skills to teach it</h2>
+    <div class="asks">
+      <div><p class="q"><span>Learn this: when I say "chase them", draft a short, polite reminder for each overdue thing someone owes me.</span></p><p class="r">One message per person, from your Waiting on list.</p></div>
+      <div><p class="q"><span>Learn this: when I say "after the call" and tell you what happened, file the meeting and draft my follow-up message.</span></p><p class="r">The meeting note, the to-dos and a message to send, in one go.</p></div>
+      <div><p class="q"><span>Learn this: when I say "team update", write Friday's update from this week's notes.</span><span>Three parts: what we won, what's stuck, and what I need.</span></p><p class="r">The same update every Friday, in your format.</p></div>
+      <div><p class="q"><span>Learn this: when I say "check WhatsApp", read today's chats with my customers on my computer and file what we agreed.</span></p><p class="r">A skill can use your computer too.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Before it clicks for you</h2>
+    <ul class="rows">
+      <li><span class="d"><b>It sees your screen</b><small>Codex sees everything in the app it opens. Close banking and anything private first.</small></span></li>
+      <li><span class="d"><b>Allow, or Always allow</b><small><b>Allow</b> is for this once. Pick <b>Always allow</b> only for an app you trust it in.</small></span></li>
+      <li><span class="d"><b>It asks before it sends</b><small>Codex shows you the words and waits for your yes. If you give it the exact words and say send, it sends.</small></span></li>
+      <li><span class="d"><b>Paying stays with you</b><small>Codex doesn't pay, and doesn't read or type passwords or card numbers. It stops and hands you the screen.</small></span></li>
+      <li><span class="d"><b>On Windows it takes the mouse</b><small>Wait while it works. You can stop it at any moment.</small></span></li>
+    </ul>
   </section>
 </div>
 </div>
