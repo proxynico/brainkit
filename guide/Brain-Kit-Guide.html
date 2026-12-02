@@ -71,7 +71,13 @@ code{font:var(--label) ui-monospace,SFMono-Regular,Menlo,monospace}
 #tab-guide:checked~.tabs [for=tab-guide],#tab-ideas:checked~.tabs [for=tab-ideas]{color:var(--fg);border-color:var(--orange)}
 #tab-guide:focus-visible~.tabs [for=tab-guide],#tab-ideas:focus-visible~.tabs [for=tab-ideas]{outline:2px solid var(--orange);outline-offset:2px}
 #tab-guide:checked~#ideas,#tab-ideas:checked~#guide{display:none}
-#ideas .cols:first-of-type,#guide .cols:first-of-type{margin-top:var(--gap)}
+.asks{display:grid;gap:10px}
+.asks>div{border:1px solid var(--line);border-left:2px solid var(--orange);border-radius:0 8px 8px 0;padding:12px 14px}
+.asks .q{margin:0;font-size:var(--row);line-height:1.45;font-weight:500}
+.asks .q span{display:block}
+.asks .r{margin:8px 0 0;color:var(--mute);font-size:var(--label);line-height:1.45}
+.recipe{margin-top:var(--gap)}
+#guide .cols:first-of-type{margin-top:var(--gap)}
 </style>
 </head>
 <body>
@@ -253,39 +259,45 @@ code{font:var(--label) ui-monospace,SFMono-Regular,Menlo,monospace}
 </div>
 
 <div id="ideas">
-<p class="sub" style="margin-top:var(--gap)">Change the names to yours. Codex answers from your notes first and names the note it used.</p>
+<p class="sub recipe">A good prompt says three things. Copy one below and change the names to yours.</p>
+<div class="tiles three">
+  <div><b>1. Who or what</b>Name the person, company, or day.</div>
+  <div><b>2. What you want back</b>A list, a draft, a plan, or a pick.</div>
+  <div><b>3. How</b>Length, order, and tone, like "under 100 words" or "overdue first".</div>
+</div>
 <div class="cols">
   <section>
     <h2>Ask your notes</h2>
-    <div class="tiles">
-      <div><b>"What did Sarah say about prices?"</b>Her words, with the date and the note.</div>
-      <div><b>"What do I owe Oakridge?"</b>Your open to-dos with them.</div>
-      <div><b>"What did I decide about deposits?"</b>The rule you set, and when.</div>
-      <div><b>"Who haven't I talked to in a month?"</b>People and companies gone quiet.</div>
+    <div class="asks">
+      <div><p class="q"><span>What has Sarah said about prices since October?</span><span>List each time, newest first, with the date and the note.</span></p><p class="r">Her words in order, so you see where the price talk is going.</p></div>
+      <div><p class="q"><span>What do I owe Oakridge Foods, and what do they owe me?</span><span>Put anything overdue first.</span></p><p class="r">Both sides of the deal on one screen.</p></div>
+      <div><p class="q"><span>What have I decided about deposits for new customers?</span><span>Quote my words and say when I decided.</span></p><p class="r">Your own rule back, so you answer the same way each time.</p></div>
+      <div><p class="q"><span>Which customers haven't I talked to in over a month?</span><span>For each, give the last thing we discussed and one next step.</span></p><p class="r">A follow-up list you can work through today.</p></div>
     </div>
   </section>
   <section>
     <h2>Add to your notes</h2>
-    <div class="tiles">
-      <div><b>"Sort this: call Sarah Friday about the quote"</b>A to-do with Friday's date.</div>
-      <div><b>"Sort this: I sent Oakridge the quote"</b>Ticks that to-do and updates their page.</div>
-      <div class="w"><b>"Sort this:" then paste anything</b>A phone note, an email, or a long ramble. Codex files the parts.</div>
+    <div class="asks">
+      <div><p class="q"><span>Sort this: call Sarah on Friday about the bread quote.</span><span>Northwind still owes me new delivery times, promised for Wednesday.</span></p><p class="r">A to-do for you and one for Northwind, both with dates.</p></div>
+      <div><p class="q"><span>Sort this: I sent Oakridge the quote today.</span><span>Sarah likes the price but wants delivery twice a week.</span></p><p class="r">The quote to-do ticked, and her request saved on Oakridge's page.</p></div>
+      <div><p class="q"><span>Sort this: [paste your phone notes from today].</span><span>The part about my mum is private.</span></p><p class="r">Work goes to pages and to-dos. The private part stays in today's note.</p></div>
     </div>
   </section>
   <section>
     <h2>Write with your notes</h2>
-    <div class="tiles">
-      <div><b>"Draft a reply to Sarah about the late delivery"</b>A draft for you to copy. Codex sends nothing.</div>
-      <div><b>"Write my team a short update on this week"</b>Built from your week's notes.</div>
-      <div class="w"><b>"Make a one-page summary of Oakridge"</b>Where things stand, open to-dos, and recent meetings.</div>
+    <div class="asks">
+      <div><p class="q"><span>Draft a reply to Sarah about the late delivery.</span><span>Say sorry once and give the new date from my notes.</span><span>Offer 5% off her next order.</span><span>Under 100 words, friendly but firm.</span></p><p class="r">A draft to copy into your email. Codex sends nothing.</p></div>
+      <div><p class="q"><span>Write a short update for my team on this week.</span><span>Three parts: what we won, what's stuck, and what I need from them.</span><span>Bullet points, at most 8.</span></p><p class="r">An update built from your week's notes, ready to paste.</p></div>
+      <div><p class="q"><span>Make a one-page brief on Oakridge Foods for my business partner.</span><span>Cover who they are, what they buy, where the deal stands, open to-dos, and risks.</span></p><p class="r">A summary someone new can read in two minutes.</p></div>
     </div>
   </section>
   <section>
     <h2>Think it through</h2>
-    <div class="tiles">
-      <div><b>"Help me plan tomorrow"</b>An order for your to-dos and meetings.</div>
-      <div><b>"What keeps coming up in my dumps this month?"</b>Themes from your daily notes.</div>
-      <div class="w"><b>"Explain this in plain words:" then paste</b>A contract, a bill, or an email you don't follow.</div>
+    <div class="asks">
+      <div><p class="q"><span>Help me plan tomorrow. I have 3 free hours in the morning.</span><span>Overdue to-dos first, then calls.</span><span>Tell me what can wait until next week.</span></p><p class="r">An order for your day, and what to push back.</p></div>
+      <div><p class="q"><span>Help me choose between Northwind and my current shipper.</span><span>Use what my notes say about price, delays, and how they treat me.</span><span>List pros and cons, then say which you'd pick and why.</span></p><p class="r">Pros and cons from your own history, and a pick.</p></div>
+      <div><p class="q"><span>Read my daily notes from this month.</span><span>What keeps coming up, and what am I putting off?</span><span>Suggest one thing to change.</span></p><p class="r">A pattern that is hard to see day to day.</p></div>
+      <div><p class="q"><span>Explain this contract in plain words: [paste it].</span><span>What am I agreeing to, and what could cost me money?</span><span>What should I ask before I sign?</span></p><p class="r">The key points and your questions. For anything serious, still ask a lawyer.</p></div>
     </div>
   </section>
 </div>
