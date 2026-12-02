@@ -65,6 +65,13 @@ details p{margin:4px 0 10px}
 details ul{margin:4px 0 10px;padding-left:18px}
 details li{margin:4px 0}
 code{font:var(--label) ui-monospace,SFMono-Regular,Menlo,monospace}
+.tab{position:absolute;appearance:none;margin:0;width:0;height:0;opacity:0}
+.tabs{display:flex;gap:8px;margin-top:var(--section);border-bottom:1px solid var(--line)}
+.tabs label{display:flex;align-items:center;min-height:48px;padding:0 12px;margin-bottom:-1px;border-bottom:2px solid transparent;color:var(--mute);font-size:var(--row);font-weight:600;cursor:pointer}
+#tab-guide:checked~.tabs [for=tab-guide],#tab-ideas:checked~.tabs [for=tab-ideas]{color:var(--fg);border-color:var(--orange)}
+#tab-guide:focus-visible~.tabs [for=tab-guide],#tab-ideas:focus-visible~.tabs [for=tab-ideas]{outline:2px solid var(--orange);outline-offset:2px}
+#tab-guide:checked~#ideas,#tab-ideas:checked~#guide{display:none}
+#ideas .cols:first-of-type,#guide .cols:first-of-type{margin-top:var(--gap)}
 </style>
 </head>
 <body>
@@ -79,7 +86,7 @@ code{font:var(--label) ui-monospace,SFMono-Regular,Menlo,monospace}
       <div><b>3</b><span>things to say</span></div>
     </div>
     <a class="get" href="https://files.sudx.io/7BFMO0mF.zip">Download Brain Kit <span>brainkit.zip</span></a>
-    <p class="sub">Works on Windows, Mac, Android, and iPhone. Notes live in Notion (recommended) or Obsidian.</p>
+    <p class="sub">Runs on a Windows or Mac computer, and you read your notes on any phone. Notes live in Notion (recommended) or Obsidian.</p>
   </div>
   <figure>
     <svg viewBox="0 0 380 264" role="img" aria-labelledby="flow-title flow-desc">
@@ -108,11 +115,16 @@ code{font:var(--label) ui-monospace,SFMono-Regular,Menlo,monospace}
   </figure>
 </section>
 
+<input class="tab" type="radio" name="tab" id="tab-guide" checked>
+<input class="tab" type="radio" name="tab" id="tab-ideas">
+<div class="tabs"><label for="tab-guide">Guide</label><label for="tab-ideas">Prompt ideas</label></div>
+
+<div id="guide">
 <div class="cols">
   <section>
     <h2>What you need</h2>
     <ul class="rows">
-      <li><span class="d"><b>Codex (ChatGPT desktop app)</b><small>On Windows (Microsoft Store or <a href="https://chatgpt.com/download/" target="_blank" rel="noopener noreferrer">chatgpt.com/download</a>) or Mac. Plus plan recommended.</small></span><span class="v">about $20/mo</span></li>
+      <li><span class="d"><b>Codex (ChatGPT desktop app)</b><small>The part of the ChatGPT app that works in a folder. Windows (<a href="https://chatgpt.com/download/" target="_blank" rel="noopener noreferrer">chatgpt.com/download</a>) or Mac. Plus plan recommended.</small></span><span class="v">about $20/mo</span></li>
       <li><span class="d"><b>Notion</b><small>Where you read your notes on computer and phone (Android or iPhone).</small></span><span class="v">free</span></li>
       <li><span class="d"><b>Brain Kit</b><small>The starter folder you download above.</small></span><span class="v">free</span></li>
     </ul>
@@ -131,7 +143,7 @@ code{font:var(--label) ui-monospace,SFMono-Regular,Menlo,monospace}
     <h2>Set it up</h2>
     <ul class="rows">
       <li><span class="n">1</span><span class="d"><b>Unzip Brain Kit into Documents</b><small>Windows: right-click <code>brainkit.zip</code>, click <b>Extract All</b>, and move the inner <code>brainkit</code> folder (with <code>START HERE.txt</code>) to Documents. Mac: double-click it.</small></span></li>
-      <li><span class="n">2</span><span class="d"><b>Open the folder in Codex</b><small>Open ChatGPT, switch to <b>Codex</b>, press <code>Ctrl + O</code> (or click <b>Add new project</b>), and pick the <code>brainkit</code> folder.</small></span></li>
+      <li><span class="n">2</span><span class="d"><b>Open the folder in Codex</b><small>In ChatGPT, switch to <b>Codex</b>, click <b>Add new project</b> (<code>Ctrl + O</code>), and pick <code>brainkit</code>.</small></span></li>
       <li><span class="n">3</span><span class="d"><b>Connect Notion</b><small>Open <b>Settings → Plugins</b> (or <b>Apps / Connectors</b>), find <b>Notion</b>, click <b>Install / Connect</b>, and sign in. Install Notion on your phone to read your notes anywhere.</small></span></li>
       <li><span class="n">4</span><span class="d"><b>Type "set me up"</b><small>Codex asks 3 short questions, shows a short list of what it will build, and sets up your Brain in Notion once you say yes.</small></span></li>
     </ul>
@@ -200,7 +212,7 @@ code{font:var(--label) ui-monospace,SFMono-Regular,Menlo,monospace}
         <text class="m" x="44" y="218">Say "Do my week" for a recap and cleanup.</text>
       </svg>
     </figure>
-    <p class="sub" style="margin-top:8px">Tip: on Windows, press <code>Win + H</code> anywhere to dictate with your voice instead of typing.</p>
+    <p class="sub" style="margin-top:8px">Away from your computer, jot it in your phone's notes and paste it in later after "Sort this". On Windows, <code>Win + H</code> dictates.</p>
   </section>
 </div>
 
@@ -230,12 +242,53 @@ code{font:var(--label) ui-monospace,SFMono-Regular,Menlo,monospace}
   <section>
     <h2>Good to know</h2>
     <ul class="rows">
-      <li><span class="d"><b>It asks before saving</b><small>Before changing your notes, Codex shows one numbered list and waits for your yes.</small></span></li>
+      <li><span class="d"><b>It works when you ask</b><small>Nothing updates by itself. Ask, and Codex reads or files your notes.</small></span></li>
+      <li><span class="d"><b>Read the list before you say yes</b><small>Before changing your notes, Codex shows one numbered list. AI can mishear a name or get a date wrong, so tell it what to fix first.</small></span></li>
       <li><span class="d"><b>Personal stays personal</b><small>Health, family, and feelings stay in your daily note and weekly recap, never on a work page.</small></span></li>
       <li><span class="d"><b>Keep secrets out of notes</b><small>Notes Codex opens are sent to your AI provider. Keep passwords, card numbers, and IDs in a password manager.</small></span></li>
       <li><span class="d"><b>Phone and backup</b><small>With Notion, your notes back up automatically and open on your Android or iPhone. With Obsidian, notes stay on your computer until you add backup or sync.</small></span></li>
     </ul>
   </section>
+</div>
+</div>
+
+<div id="ideas">
+<p class="sub" style="margin-top:var(--gap)">Change the names to yours. Codex answers from your notes first and names the note it used.</p>
+<div class="cols">
+  <section>
+    <h2>Ask your notes</h2>
+    <div class="tiles">
+      <div><b>"What did Sarah say about prices?"</b>Her words, with the date and the note.</div>
+      <div><b>"What do I owe Oakridge?"</b>Your open to-dos with them.</div>
+      <div><b>"What did I decide about deposits?"</b>The rule you set, and when.</div>
+      <div><b>"Who haven't I talked to in a month?"</b>People and companies gone quiet.</div>
+    </div>
+  </section>
+  <section>
+    <h2>Add to your notes</h2>
+    <div class="tiles">
+      <div><b>"Sort this: call Sarah Friday about the quote"</b>A to-do with Friday's date.</div>
+      <div><b>"Sort this: I sent Oakridge the quote"</b>Ticks that to-do and updates their page.</div>
+      <div class="w"><b>"Sort this:" then paste anything</b>A phone note, an email, or a long ramble. Codex files the parts.</div>
+    </div>
+  </section>
+  <section>
+    <h2>Write with your notes</h2>
+    <div class="tiles">
+      <div><b>"Draft a reply to Sarah about the late delivery"</b>A draft for you to copy. Codex sends nothing.</div>
+      <div><b>"Write my team a short update on this week"</b>Built from your week's notes.</div>
+      <div class="w"><b>"Make a one-page summary of Oakridge"</b>Where things stand, open to-dos, and recent meetings.</div>
+    </div>
+  </section>
+  <section>
+    <h2>Think it through</h2>
+    <div class="tiles">
+      <div><b>"Help me plan tomorrow"</b>An order for your to-dos and meetings.</div>
+      <div><b>"What keeps coming up in my dumps this month?"</b>Themes from your daily notes.</div>
+      <div class="w"><b>"Explain this in plain words:" then paste</b>A contract, a bill, or an email you don't follow.</div>
+    </div>
+  </section>
+</div>
 </div>
 </main>
 </body>
