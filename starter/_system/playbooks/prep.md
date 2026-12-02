@@ -16,7 +16,7 @@ One short line each:
 
 - **Who:** the person or company, in one line.
 - **Now:** where things stand, from the person's `## Now`, or their company's when it is empty.
-- **Last time:** the date, what happened and what was left open, from the newest Timeline line or meeting note.
+- **Last time:** the last contact under the Pages rule, what happened and what was left open.
 - **You owe:** their open to-dos toward this person or company.
 - **They owe you:** the open Waiting on lines.
 - **Ask about:** two or three questions the open points raise.

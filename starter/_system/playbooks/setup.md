@@ -1,6 +1,6 @@
 # Setup
 
-Turns the empty starter into this person's brain, in one sitting of about 15 minutes. You do the digging: connect what they already use, read it, and ask only what it leaves open.
+Set up their notes using what they already have. To resume a partial setup, use the saved store and parts in step 5, inspect what already exists and get approval for any work whose approval you cannot recover.
 
 ## 1. Choose where the notes live and how big to start
 
@@ -32,7 +32,7 @@ Look among your tools for each connector below, then send one message: what is a
 
 Email and calendar are theirs to skip: take a skip at once and go on. When their app lists no connector for their mail, say so and go on.
 
-**Undo**, when they chose Obsidian. Check silently whether Git is already available: on a Mac run `xcode-select -p` first (do not run `git` if that fails), and on Windows or Linux run `git --version`. When Git is present and this folder is not yet a repository, run `git init`, set `user.name` to `Brain` and `user.email` to `brain@localhost` for this folder when `git config user.name` prints nothing, and commit every file as `start`. When Git is missing, say nothing about Terminal or installing Git: Undo works automatically through `_system/.undo/`.
+For Obsidian, check whether local history is available. On Mac check `xcode-select -p` before running Git; on Windows or Linux check `git --version`. Without Git, silently use the Undo rule's file copies and carry on.
 
 **Done when** Notion is connected if they chose it, and email and calendar are each connected or skipped.
 
@@ -70,7 +70,9 @@ When you investigated, open with what you found in six lines at most, so they ca
 
 Send the list of everything you will create, under Approval, with each page and each to-do on its own line so they can strike one. Wait for their yes.
 
-Then replace `setup: pending` in `_system/store.md` with `store: notion` or `store: obsidian`, and under it the `parts:` line of their size:
+After approval, initialize local history for Obsidian if Git is available and this folder lacks its own repository. Set missing Git name or email locally to `Brain` or `brain@localhost` and commit the starter as `start`. Use Undo for the remaining writes.
+
+Keep `setup: pending` in `_system/store.md` while saving `store: notion` or `store: obsidian` and the `parts:` line:
 
 | Size | `parts:` |
 |---|---|
@@ -78,16 +80,16 @@ Then replace `setup: pending` in `_system/store.md` with `store: notion` or `sto
 | Personal | `daily, todo, people, library, weeks` |
 | Work | `daily, todo, people, library, weeks, companies, meetings, company` |
 
-When `store: notion`, build Brain as `_system/notion.md` says. Then write, keeping to the parts in use:
+For Notion, build or resume Brain as `_system/notion.md` says. Match existing notes, rows and promises before filling in missing approved items. Recover the approved inputs from the chat or ask for the missing details. Keep to the active parts:
 
-- **Today's daily note**, from its template, with their intro in their words under `## Dump`, below a bold `HH:MM` line with the time now. Under it, each finding from their mail and calendar that they approved, one line each, below a line that says where it came from. It is the source of everything else setup writes.
+- **Today's daily note**, from its template, with their intro in their words under `## Filed`, below a bold `HH:MM` line with the time now. Under it, each finding from their mail and calendar that they approved, one line each, below a line that says where it came from. It is the source of everything else setup writes.
 - **About me** from their answers, in their words, with what they want to stay on top of as their morning question, the language named under `## How to work with me`, and how they write under `## How I write` when their mail or their pasted messages showed it.
 - **One page** for each person and company they named or approved, from its template: the opening line in their words, `kind` and `stage` only when they track business relationships and said enough to choose, what they said is true today under `## Now`, and one Timeline line for anything dated they said.
 - **A to-do** for each thing they said or approved that they must do or are waiting for.
 
-When notes live in this folder and it is a Git repository, commit as `setup: <their name>'s brain`.
+Read back the approved notes, tasks and store settings. Only then remove `setup: pending` and any temporary setup name. In a local Git brain, commit as `setup: <their name>'s brain`.
 
-**Done when** `_system/store.md` carries the store and its `parts:` line, Brain is built if in Notion, and every person they named has a page, and every company too when `companies` is in use.
+**Done when** the store opens, every approved item is present once, and the pending marker is gone.
 
 ## 6. Show them
 

@@ -25,4 +25,4 @@ Write it as they would, at the length they would, in the reader's language. Unde
 - A correction that would hold next time, such as "I never say that", is proposed for `## How I write` under Approval.
 - When they say it was sent, their sentence and the message's text are a dump in the chat: follow `dump.md`, so the to-do it answers is ticked and the page hears of it.
 
-**Done when** they have a draft they can send as it is, and nothing was sent.
+**Done when** they have a draft and know which missing facts to fill before sending.

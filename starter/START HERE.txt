@@ -1,6 +1,6 @@
 Brain Kit
 
 You don't need to edit any of these files.
-1. Open this folder in the Codex (ChatGPT) desktop app.
-2. Connect Notion in Settings -> Plugins. Gmail or Outlook too, if you like.
-3. Type: set me up
+1. Open this folder in Codex (ChatGPT) or in Claude Cowork or Code on your computer.
+2. Type: Read AGENTS.md and set me up.
+3. Choose Notion for online notes or Obsidian for local files. Connect the apps you want when asked.

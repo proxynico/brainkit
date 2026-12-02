@@ -14,6 +14,8 @@ Choose by what they ask:
 | How they want replies or to be worked with | `me/about.md`, under `## How to work with me`, under Approval |
 | A lasting decision | The Calls rule |
 
+For a preference or decision, follow its rule and finish. Continue below for a playbook.
+
 **Done when** what they asked has one place.
 
 ## 2. Get the job
@@ -46,8 +48,8 @@ Name the file after the skill, in lowercase with hyphens: `quote-for.md`.
 
 Send one message under Approval. For a new skill it holds the example or the run's result, the steps in plain words, and the phrase that starts it. In its list a skill is one line, by its name: saved, changed or removed.
 
-On their yes, write the playbook and its row under Their skills: the phrase with an example in it, as the rows of the Jobs table have, then the file and what it does. A removal deletes both.
+On their yes, write the playbook. For a personal skill, add or update its row in the Their skills table with a sample phrase, file and purpose. A removal deletes both. A change to a built-in job keeps its existing Jobs row.
 
-This job writes only in this folder, so "undo that" takes it back as Undo says for this folder, wherever the notes live.
+Playbooks and their job rows stay in this folder. Preferences and decisions use their note's store. Follow Undo for the places this job wrote.
 
 **Done when** the playbook and its row are written or removed, and the Report gives the phrase to say.

@@ -2,11 +2,11 @@
 
 This folder is one person's brain: notes they read in Notion or in Obsidian, and you keep current. `me/`, `daily/` and `library/` are their second brain. `people/`, `companies/`, `meetings/` and `company/` hold their work and contacts. `todo.md` is the one list of what is owed.
 
-They are not technical. Reply in plain words and short lists, call a note by its title, and write a date as `Wed, Dec 2`. Inside notes a date is `2026-12-02`.
+They are not technical. Reply in plain words and short lists, call a note by its title, and write a date as `Wed, Dec 2`. Use `2026-12-02` in note fields. Preserve the person's own wording in verbatim text.
 
 ## Start here
 
-`_system/store.md` says whether the notes live in Notion or in this folder, and which parts of the brain are in use, as Parts below says. While it carries `setup: pending`, follow `_system/playbooks/setup.md` before any other job. When it says `store: notion`, read `_system/notion.md` before reading or writing any note: the rules and playbooks name the folder's paths, and that file says what each one is in Notion.
+`_system/store.md` records where the notes live and which parts are in use. While it says `setup: pending`, or says `store: notion` without a Brain link, follow the setup playbook before any other job. With `store: notion`, read `_system/notion.md` before working with notes.
 
 ## Jobs
 
@@ -56,7 +56,7 @@ A daily note, meeting note, page or recap takes its shape from `_system/template
 
 **Parts.** Each row above except `me/about.md` and `_system/` is a part, named by its path: `daily`, `meetings`, `people`, `companies`, `company`, `library`, `weeks` and `todo`. `_system/store.md` lists the parts this brain uses on its `parts:` line, and with no such line it uses them all. A part not listed is neither read nor written. A name that would get a page there stays plain words, and a fact that would go there goes on the page of the person it came from, or else stays in the daily note.
 
-A part is added when they ask for it, or for a job whose own note goes there, such as a meeting note or a recap. Adding it is the first change in that job's Approval list, or a list of its own when they asked for the part alone. With `people` or `companies`, the list also holds a page for each name already in the notes that the Pages rule gives one. On their yes, add the part to `parts:`, build it as `_system/notion.md` says when the notes live in Notion, and go on with the job. On a no, what they brought goes in the daily note as a dump.
+For “make it a Work brain” or another size, add the missing parts from the size table in `setup.md` to the existing brain. Keep existing notes and active parts. A part is also added when they ask for it, or for a job whose own note goes there, such as a meeting note or a recap. Adding it is the first change in that job's Approval list, or a list of its own when they asked for the part alone. With `people` or `companies`, list each qualifying page under the Pages rule. Include the existing people and open to-dos to link to their company wherever the notes establish it. Once approved, fill in the company's `## People` or Notion relations so its next step includes those promises. On their yes, add the part to `parts:`, build it as `_system/notion.md` says when the notes live in Notion, and go on with the job. On a no, what they brought goes in the daily note as a dump.
 
 ## Rules
 
@@ -74,6 +74,7 @@ A part is added when they ask for it, or for a job whose own note goes there, su
 - Link at the first mention in every note, keeping the word they used: `[[Sarah Miller|Sarah]]`. Add a short name or other spelling to `aliases` the first time a writing job resolves it.
 - A fact goes on the one page it is mostly about: what a person is like on the person's page, the business on their company's.
 - A new fact is one dated line under `## Timeline`, newest first. `## Now` holds what is true today, and a new fact replaces the Now line it supersedes. Rewrite the opening line when a fact makes it wrong.
+- Last contact is the latest dated call, meeting or direct correspondence with that person, or with anyone at that company on its behalf. Use the date the exchange happened. Check the linked notes for evidence. News, internal work and planned meetings do not count. Without evidence the date is unknown.
 - A company's `kind` says what it is to them: `customer` buys or might buy from them, `supplier` sells to them, `partner` works alongside them, and `other` is the rest. Leave it blank if they do not track business types.
 - A customer has a `stage`, left blank until the notes show it: `lead` before any talk, `talking`, `proposal` once a quote or offer is out, `buying` once they buy, `former` once they stop. A stage change edits the frontmatter, and the Timeline line of the fact behind it is its record.
 
@@ -81,10 +82,10 @@ A part is added when they ask for it, or for a job whose own note goes there, su
 
 - `## Mine` holds what they must do. `## Waiting on` holds what someone owes them, written `[[Owner]]: what`. `## Home` holds personal ones.
 - A line links its person or company, carries the due date when the source gives one, and ends with its source: `- [ ] Send the quote to [[Oakridge Foods]] · due 2026-12-03 · [[2026-11-28 Oakridge call]]`.
-- Before adding, look for a line with the same owner and promise and update it. When a source says a to-do is done, tick it.
+- Update an existing line for the same owner and promise. When the source confirms completion, tick it and add `· done YYYY-MM-DD` using the day the work finished. Keep the promise's source and link the evidence of completion last. When the day is unknown, leave it undated. Reopening clears the completion date. Dating or reopening a task also removes any `completion date unknown` note.
 - A company's next step is its earliest open line in `todo.md` linking it or any of its `## People`, in any section, with undated lines last. Nothing else records a next step.
 
-**Calls.** A lasting decision they make, such as "we never deliver without a deposit", is proposed in the approval list as a plain rule in the `company/` note for its subject, created as the note playbook says when missing, or in `me/about.md` when it is personal.
+**Calls.** A lasting decision they make, such as "we never deliver without a deposit", is proposed in the approval list as a plain rule in the `company/` note for its subject, created as the note playbook says when missing, or in `me/about.md` when it is personal. Date the decision when the source gives the day, including a decision made in this chat today. For an existing rule of unknown age, label the date you recorded it.
 
 **Private.** What they say about health, family, friends and feelings stays in the daily note and the weekly recap, and its to-dos go under `## Home`. None of it goes on a work page. A password, card number or ID number goes in no note: tell them to keep it in a password manager.
 
@@ -93,4 +94,4 @@ A part is added when they ask for it, or for a job whose own note goes there, su
 **Undo.** What a job wrote in Notion is taken back as `_system/notion.md` says. What a job wrote in this folder, wherever the notes live:
 
 - **With Git.** When the folder is a Git repository, a job that writes makes two commits: before its first write, commit their hand edits as `their edits`; after its last write, commit your changes as `<playbook>: <the main point>`. "Undo that" commits their hand edits the same way, runs `git revert` on the newest playbook commit not yet undone, and tells them what went away and what came back. On a conflict, run `git revert --abort` and tell them which note they changed since so they can fix that line by hand.
-- **Without Git.** Before a job's first write, clear `_system/.undo/` and copy each existing file the job will edit into `_system/.undo/before/` keeping its relative path. After writing, copy each edited or newly created file into `_system/.undo/after/` keeping its relative path, and list every newly created file (one relative path per line, excluding a daily note written by dump) in `_system/.undo/created.txt`. On "Undo that", compare each live file against `_system/.undo/after/`: restore unchanged edited files from `_system/.undo/before/`, delete unchanged files listed in `_system/.undo/created.txt`, and leave any file they edited since untouched while naming it so they can fix it by hand. Clear `_system/.undo/` and report what went away and what came back. If `_system/.undo/` is missing or empty, say there is nothing left to undo.
+- **Without Git.** Start fresh snapshots in `_system/.undo/` for each approved job. Before writing, save each file the job will change or delete in its `before/`, keeping the file's path. After writing, save the resulting files in its `after/` and list deleted paths in its `deleted.txt`. On undo, restore a deleted file from `before/` if its path is still empty. For a live file matching `after/`, restore its before-copy, or remove it if it was new. Keep later hand edits, including a replacement at a deleted path. Undo a skill's job row and playbook together. If either conflicts, keep both as found. Save unresolved before-copies under a separate recovery folder inside `_system/.undo/` that subsequent jobs leave alone. Name those paths and verify the restored files before clearing the job's snapshots. Without a job snapshot, report any saved recovery copies or say there is nothing to undo. The dump playbook says when to back up the person's words.
