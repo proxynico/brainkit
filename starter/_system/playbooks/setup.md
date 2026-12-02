@@ -80,7 +80,7 @@ Then replace `setup: pending` in `_system/store.md` with `store: notion` or `sto
 
 When `store: notion`, build Brain as `_system/notion.md` says. Then write, keeping to the parts in use:
 
-- **Today's daily note**, from its template, with their intro in their words under `## Dump`, below a bold `HH:MM` line with the time now. Under it, each finding from their mail and calendar that they approved, one line each, below a line that says where it came from. It is the source of everything else setup writes.
+- **Today's daily note**, from its template, with their intro in their words under `## Filed`, below a bold `HH:MM` line with the time now. Under it, each finding from their mail and calendar that they approved, one line each, below a line that says where it came from. It is the source of everything else setup writes.
 - **About me** from their answers, in their words, with what they want to stay on top of as their morning question, the language named under `## How to work with me`, and how they write under `## How I write` when their mail or their pasted messages showed it.
 - **One page** for each person and company they named or approved, from its template: the opening line in their words, `kind` and `stage` only when they track business relationships and said enough to choose, what they said is true today under `## Now`, and one Timeline line for anything dated they said.
 - **A to-do** for each thing they said or approved that they must do or are waiting for.
