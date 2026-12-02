@@ -151,6 +151,7 @@ code{font:var(--row) var(--mono);color:var(--fg)}
       <li><span class="d"><b>Codex (ChatGPT desktop app)</b><small>The part of the ChatGPT app that works in a folder. Windows (<a href="https://chatgpt.com/download/" target="_blank" rel="noopener noreferrer">chatgpt.com/download</a>) or Mac. Plus plan recommended.</small></span><span class="v">about $20/mo</span></li>
       <li><span class="d"><b>Notion</b><small>Where you read your notes on computer and phone (Android or iPhone).</small></span><span class="v">free</span></li>
       <li><span class="d"><b>Brain Kit</b><small>The starter folder you download above.</small></span><span class="v">free</span></li>
+      <li><span class="d"><b>Your email and calendar (optional)</b><small>Gmail or Outlook. Codex reads your sent mail to learn how you write and who you deal with, so you type less.</small></span><span class="v">yours</span></li>
     </ul>
     <details>
       <summary>Using Claude, Obsidian, or Granola?</summary>
@@ -168,19 +169,21 @@ code{font:var(--row) var(--mono);color:var(--fg)}
     <ul class="rows">
       <li><span class="n">1</span><span class="d"><b>Unzip Brain Kit into Documents</b><small>Windows: right-click <code>brainkit.zip</code>, click <b>Extract All</b>, and move the inner <code>brainkit</code> folder (with <code>START HERE.txt</code>) to Documents. Mac: double-click it.</small></span></li>
       <li><span class="n">2</span><span class="d"><b>Open the folder in Codex</b><small>In ChatGPT, switch to <b>Codex</b>, click <b>Add new project</b> (<code>Ctrl + O</code>), and pick <code>brainkit</code>.</small></span></li>
-      <li><span class="n">3</span><span class="d"><b>Connect Notion</b><small>Open <b>Settings → Plugins</b> (or <b>Apps / Connectors</b>), find <b>Notion</b>, click <b>Install / Connect</b>, and sign in. Install Notion on your phone to read your notes anywhere.</small></span></li>
-      <li><span class="n">4</span><span class="d"><b>Type "set me up"</b><small>Codex asks where your notes live and how big to start, then 3 short questions. It shows what it will build and sets up your Brain in Notion once you say yes.</small></span></li>
+      <li><span class="n">3</span><span class="d"><b>Connect Notion, and your email</b><small>Open <b>Settings → Plugins</b> (or <b>Apps / Connectors</b>), find <b>Notion</b>, click <b>Install / Connect</b>, and sign in. Do the same for <b>Gmail</b> or <b>Outlook</b> and your calendar, or skip them. Install Notion on your phone to read your notes anywhere.</small></span></li>
+      <li><span class="n">4</span><span class="d"><b>Type "set me up"</b><small>Codex asks where your notes live and how big to start. With email connected, it reads your sent mail and shows what it found: how you write, who you deal with, and what you promised. You correct it, and it builds your Brain in Notion once you say yes.</small></span></li>
     </ul>
 
     <div class="chat" aria-label="Example of the first chat">
       <div class="me">set me up</div>
       <div class="ai">Where should your notes live: Notion (recommended) or Obsidian? How big to start: Basic (recommended), Personal, or Work?</div>
       <div class="me">Notion, basic.</div>
-      <div class="ai">Notion is ready. Three quick questions: 1. Name and language. 2. Your days and key people. 3. What to stay on top of.</div>
-      <div class="me">Mark, English. I supply bakeries, mostly working with Sarah at Oakridge...</div>
-      <div class="ai">I will create in Notion: About me, Today's note, Sarah Miller, and 1 to-do. Go ahead?</div>
+      <div class="ai">Notion is ready. Connect Gmail or Outlook and I'll learn how you write and who you deal with. Or say skip.</div>
+      <div class="me">Connected Gmail.</div>
+      <div class="ai">From your sent mail: you write short and sign "Mark". You deal most with Sarah Miller and Tom Reyes. You owe Sarah a quote by Friday. Right?</div>
+      <div class="me">Yes. I want to stay on top of the quotes I owe.</div>
+      <div class="ai">I will create in Notion: About me, Today's note, Sarah Miller, Tom Reyes, and 2 to-dos. Go ahead?</div>
       <div class="me">Yes</div>
-      <div class="ai">Done. Open your Brain in Notion here. Ready for a 2-minute dump?</div>
+      <div class="ai">Done. Open your Brain in Notion here. Try "Prep me for Sarah".</div>
     </div>
 
     <details>
@@ -190,8 +193,10 @@ code{font:var(--row) var(--mono);color:var(--fg)}
         <li><b>Obsidian instead of Notion:</b> Skip Step 3, install Obsidian, click <b>Open folder as vault</b>, and pick <code>brainkit</code>.</li>
         <li><b>Claude instead of Codex:</b> Open <code>brainkit</code> in the <b>Cowork</b> (or <b>Code</b>) tab, connect Notion under <b>Settings → Connectors</b>, then type <code>set me up</code>.</li>
         <li><b>Notion access:</b> Connecting Notion lets your AI read the pages your Notion account can see, not only Brain.</li>
+        <li><b>Email access:</b> Connecting email lets your AI read your mail. At setup it reads your sent mail of the last 30 days, and it copies no password or card number.</li>
+        <li><b>No Gmail or Outlook in the list:</b> Skip email. Codex asks you to name your people and paste two or three messages you wrote.</li>
       </ul>
-      <p>Sources, checked Dec 1, 2026: <a href="https://chatgpt.com/download/" target="_blank" rel="noopener noreferrer">ChatGPT desktop download</a>, <a href="https://developers.openai.com/codex/agent-configuration/agents-md" target="_blank" rel="noopener noreferrer">OpenAI AGENTS.md guide</a>, <a href="https://code.claude.com/docs/en/desktop-quickstart" target="_blank" rel="noopener noreferrer">Claude desktop quickstart</a>. Desktop app menu wording can shift between updates.</p>
+      <p>Sources, checked Dec 1, 2026: <a href="https://chatgpt.com/download/" target="_blank" rel="noopener noreferrer">ChatGPT desktop download</a>, <a href="https://developers.openai.com/codex/agent-configuration/agents-md" target="_blank" rel="noopener noreferrer">OpenAI AGENTS.md guide</a>, <a href="https://code.claude.com/docs/en/desktop-quickstart" target="_blank" rel="noopener noreferrer">Claude desktop quickstart</a>. Desktop app menu wording can shift between updates. Email and calendar, checked Dec 2, 2026: <a href="https://help.openai.com/en/articles/11487775-connectors-in-chatgpt" target="_blank" rel="noopener noreferrer">ChatGPT connectors</a>, <a href="https://claude.com/docs/connectors/google/gmail" target="_blank" rel="noopener noreferrer">Claude Gmail connector</a>. Which mail services your plan offers can differ.</p>
     </details>
   </section>
 </div>

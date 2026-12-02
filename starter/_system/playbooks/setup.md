@@ -47,7 +47,7 @@ With email connected, read their sent mail of the last 30 days, newest first and
 
 With a calendar connected, read the next seven days and note who they meet.
 
-Read for these lines and nothing more. Under Private, a personal thread teaches how they write and gives no page and no to-do. A password or a number in a mail is copied nowhere.
+Read for these lines and nothing more. The Private rule holds for what you read: a personal thread or event teaches how they write and gives no page, and what it leaves open is a to-do for `## Home`. A password, card number or ID number in a mail is copied nowhere.
 
 With neither connected, skip this step.
 
@@ -57,7 +57,7 @@ With neither connected, skip this step.
 
 Send one short numbered message. Tell them they can type or tap their mic and talk, in any order, and skip anything.
 
-When you investigated, open with what you found in six lines at most, so they can correct it, and make each finding the default of its question. Ask only what is still open:
+When you investigated, open with what you found in six lines at most, so they can correct it. A question your findings answer is left out, and one they answer in part carries the finding as its default. Otherwise ask:
 
 1. Your name, and the language you want your notes in.
 2. What fills your days, and the people and companies you deal with most, with a few words on each.
@@ -81,7 +81,7 @@ Then replace `setup: pending` in `_system/store.md` with `store: notion` or `sto
 When `store: notion`, build Brain as `_system/notion.md` says. Then write, keeping to the parts in use:
 
 - **Today's daily note**, from its template, with their intro in their words under `## Dump`, below a bold `HH:MM` line with the time now. Under it, each finding from their mail and calendar that they approved, one line each, below a line that says where it came from. It is the source of everything else setup writes.
-- **About me** from their answers, in their words, with the language named under `## How to work with me`, and how they write under `## How I write` when their mail or their pasted messages showed it.
+- **About me** from their answers, in their words, with what they want to stay on top of as their morning question, the language named under `## How to work with me`, and how they write under `## How I write` when their mail or their pasted messages showed it.
 - **One page** for each person and company they named or approved, from its template: the opening line in their words, `kind` and `stage` only when they track business relationships and said enough to choose, what they said is true today under `## Now`, and one Timeline line for anything dated they said.
 - **A to-do** for each thing they said or approved that they must do or are waiting for.
 
@@ -93,7 +93,7 @@ When notes live in this folder and it is a Git repository, commit as `setup: <th
 
 Reply with:
 
-- Where to open their brain (the Notion link to Brain, or Obsidian).
+- Where to open their brain: the Notion link to Brain, or in Obsidian, Open folder as vault and this folder.
 - Three starter things they can say right away:
   - **"Process my dump"** (or just type/dictate thoughts and say **"Sort this"**)
   - **"What's on today?"**
