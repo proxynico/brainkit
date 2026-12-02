@@ -81,7 +81,7 @@ A part is added when they ask for it, or for a job whose own note goes there, su
 
 - `## Mine` holds what they must do. `## Waiting on` holds what someone owes them, written `[[Owner]]: what`. `## Home` holds personal ones.
 - A line links its person or company, carries the due date when the source gives one, and ends with its source: `- [ ] Send the quote to [[Oakridge Foods]] · due 2026-12-03 · [[2026-11-28 Oakridge call]]`.
-- Before adding, look for a line with the same owner and promise and update it. When a source says a to-do is done, tick it.
+- Update an existing line for the same owner and promise. When the source confirms completion, tick it and add `· done YYYY-MM-DD` before its source link, using the day the work finished. When the day is unknown, leave it undated. Reopening clears the completion date.
 - A company's next step is its earliest open line in `todo.md` linking it or any of its `## People`, in any section, with undated lines last. Nothing else records a next step.
 
 **Calls.** A lasting decision they make, such as "we never deliver without a deposit", is proposed in the approval list as a plain rule in the `company/` note for its subject, created as the note playbook says when missing, or in `me/about.md` when it is personal.

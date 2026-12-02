@@ -7,7 +7,7 @@ When `_system/store.md` says `store: notion`, every note lives in Notion under o
 | In the folder | In Notion | Properties besides the title, `Name` |
 |---|---|---|
 | `me/about.md` | The page About me | |
-| `todo.md` | The database To-dos, one row per to-do | `Done` checkbox, `List` select (Mine, Waiting on, Home), `Due` date, `People` relation, `Companies` relation, `Source` text |
+| `todo.md` | The database To-dos, one row per to-do | `Done` checkbox, `Completed` date, `List` select (Mine, Waiting on, Home), `Due` date, `People` relation, `Companies` relation, `Source` text |
 | `people/` | The database People | `Aliases` text, comma-separated, `Company` relation to Companies |
 | `companies/` | The database Companies | `Kind` select and `Stage` select, with the values the Pages rule lists, `Aliases` text, `Last touch` date |
 | `meetings/` | The database Meetings | `Date`, `People` relation, `Companies` relation, `Recording` text |
@@ -23,8 +23,8 @@ When `_system/store.md` says `store: notion`, every note lives in Notion under o
 - **To-dos.** A section of `todo.md` is a value of `List`. Ticking is `Done`. A title reads as its line would in the folder, names included as plain words. Its relations carry the same people and companies, and the company of each person it names, so a company's next step is found by its relation.
 - **People of a company.** The `Company` relation on People lists them, so a company page has no `## People` section.
 - **Last touch.** Each time you add a Timeline line to a company, set `Last touch` to the date of its newest line. The morning playbook reads it, and a blank `Last touch` means the company has no Timeline line.
-- **Done to-dos.** The week playbook leaves done rows in place. Its Done section lists the rows ticked during that week, by when they were last edited.
-- **Reading.** List a database's rows through the connector's query tool, and list To-dos filtered to rows not done, since done rows pile up. Find a person or company's to-dos and meetings by querying those databases on their relation rather than reading back-relations on the page, since Notion still lists trashed pages in back-relations. When the connection cannot list rows, or a list comes back cut short, say what you could not read.
+- **Completion dates.** `Completed` holds the date in the To-dos rule. For an older database, propose adding the date property with the next approved write that needs it. An absent property or empty date means unknown.
+- **Reading.** Query open To-dos for daily work. For a recap also query done rows completed in the week and those without a completion date. Find related to-dos and meetings through their own relations, since back-relations include trashed pages. Follow all result pages. If a needed list is incomplete, report the gap and leave the existing recap and tasks intact.
 
 ## Building it
 

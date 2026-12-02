@@ -4,7 +4,7 @@ One week's recap, the done to-dos cleared, and a check of the notes. A week runs
 
 ## 1. Gather
 
-Read the week's daily notes and meeting notes, the Timeline lines dated in it, and `todo.md`.
+Read the week's daily notes, meetings and Timeline entries, open and completed to-dos, and the existing recap for that week.
 
 **Done when** you have read every daily note and meeting note of the week.
 
@@ -14,7 +14,7 @@ Draft the recap from the weekly template. It is their own record, so it lists to
 
 - **What happened.** By company, project or part of life, three lines at most each.
 - **Decided.** The week's decisions, one line each.
-- **Done.** Every ticked line of `todo.md`, whenever it was ticked.
+- **Done.** Keep entries already filed for this week. Add each newly found completion in its Monday–Sunday dates once, with its source. For an undated tick, use a source that says when the work finished or ask. Its due date, original promise and last edit do not date its completion. Leave unresolved ticks in place.
 - **Open.** As of today: to-dos due in the next seven days, to-dos overdue, and how many carry no date.
 - **Noticed.** At most three things that came up on more than one day of their dumps, each with the days. Leave the section empty when nothing did.
 
@@ -40,8 +40,8 @@ Send the draft recap, then one list under Approval. Each fix is its own numbered
 
 ## 5. Write
 
-1. **Recap** at `weeks/<week>.md`.
-2. **To-dos.** Remove every ticked line from `todo.md`.
+1. **Recap.** Update the existing `weeks/<week>.md` or create it. Read back Done and its sources.
+2. **To-dos.** In the folder, remove only approved, still-ticked items whose completion you verified in that week's recap. In Notion, keep the rows.
 3. **Fixes** they approved.
 
-**Done when** the recap is written, no ticked line is left in `todo.md`, and the Report is sent.
+**Done when** the recap retains every verified completion once and lists cleared in the Report match what you filed.
