@@ -21,6 +21,10 @@ Match what they ask to a row, read its playbook in `_system/playbooks/`, and fol
 | "Prep me for Sarah" | `prep.md` | A one-screen brief on a person or company before a meeting. Writes nothing |
 | "Do my week" | `week.md` | The week's recap, done to-dos cleared, and a check of the notes |
 | "File this", "write down how we do this" | `note.md` | An article, idea, piece of research or procedure filed in `library/` or `company/` |
+| "Am I drifting?", "where did my month go?" | `drift.md` | What they said matters, against where the last 30 days went |
+| "What am I not seeing?" | `emerge.md` | What their notes imply and they never said |
+| "Challenge this", "push back on my plan" | `challenge.md` | The case against a plan or a draft, from their own notes. Writes nothing |
+| "Write as me", "draft a reply to Sarah" | `write.md` | A message in their voice, from what the notes hold. Sends nothing |
 | "Learn this", "from now on, when I say…", "save that as a skill" | `skill.md` | Saves a job they describe, or just did with you, as a skill they start with a short phrase. Changes or removes one too |
 | "Use my computer", "read my WhatsApp chat with Sarah", "send it for me" | `computer.md` | Turns on computer use, then reads or acts in an app no connector reaches |
 | "Undo that" | none | Takes back the last job, as Undo below says |

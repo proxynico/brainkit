@@ -87,6 +87,14 @@ code{font:var(--row) var(--mono);color:var(--fg)}
 .recipe{margin-top:var(--gap)}
 #guide .cols:first-of-type,#more .cols:first-of-type{margin-top:var(--gap)}
 .flow{margin:16px 0}
+.bars{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0 8px;font-size:var(--row);line-height:1.43}
+.bars p{margin:0 0 4px;color:var(--fg);font-size:var(--row);font-weight:500}
+.bars div{display:grid;grid-template-columns:104px 1fr 56px;gap:12px;align-items:center;margin-top:12px;color:var(--soft)}
+.bars em{font-style:normal}
+.bars i{display:block;height:8px;border-radius:4px;background:var(--line)}
+.bars i b{display:block;height:8px;border-radius:4px;background:var(--fg)}
+.bars .hi b{background:var(--clay)}
+.bars span{font:var(--label) var(--mono);font-variant-numeric:tabular-nums;text-align:right}
 </style>
 </head>
 <body>
@@ -313,6 +321,40 @@ code{font:var(--row) var(--mono);color:var(--fg)}
 </div>
 </div>
 <div id="more" class="pane">
+<div class="cols">
+  <section>
+    <h2>Think with your notes</h2>
+    <p class="sub">Ask these once you have a few weeks of notes. Each answer names the notes it came from.</p>
+    <ul class="rows">
+      <li><span class="d"><b>"Am I drifting?"</b><small>What you said matters this year, next to where your last 30 days went.</small></span></li>
+      <li><span class="d"><b>"What am I not seeing?"</b><small>Up to three patterns your notes show and you never said.</small></span></li>
+      <li><span class="d"><b>"Challenge this: [your plan]"</b><small>The case against it, from your own rules and history, and a verdict.</small></span></li>
+    </ul>
+    <div class="bars" role="img" aria-label="Example of drift: Oakridge Foods came up on 8 days, deliveries on 3, and new cafes on 1.">
+      <p>Example. You said: win ten new cafe customers.</p>
+      <div><em>Oakridge Foods</em><i><b style="width:100%"></b></i><span>8 days</span></div>
+      <div><em>Deliveries</em><i><b style="width:38%"></b></i><span>3 days</span></div>
+      <div class="hi"><em>New cafes</em><i><b style="width:13%"></b></i><span>1 day</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Write as you</h2>
+    <p class="sub">Codex drafts a message the way you write, with the facts from your notes. It sends nothing.</p>
+    <ul class="rows">
+      <li><span class="n">1</span><span class="d"><b>Say "Write as me" and what you need</b><small>A reply, an update, a quote. Name the person.</small></span></li>
+      <li><span class="n">2</span><span class="d"><b>Paste two or three messages you wrote</b><small>The first time only. Codex saves how you write in About me.</small></span></li>
+      <li><span class="n">3</span><span class="d"><b>Correct it</b><small>"Shorter." "I never say that." It keeps the correction.</small></span></li>
+    </ul>
+    <div class="chat" aria-label="Example of writing and challenging">
+      <div class="me">Write as me: tell Sarah no to 10% off, but offer something.</div>
+      <div class="ai">"Hi Sarah, can't do 10%. 5% for the one-year contract works. Mark" I chose 5% because your price rule stops there.</div>
+      <div class="me">Challenge this: I want to give her the 10% anyway.</div>
+      <div class="ai">It breaks your rule "No discount above 5%", and Oakridge paid late twice. Verdict: stay at 5%.</div>
+    </div>
+  </section>
+</div>
+
 <div class="cols">
   <section>
     <h2>Teach it a skill</h2>
