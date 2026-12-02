@@ -24,7 +24,7 @@ When `_system/store.md` says `store: notion`, every note lives in Notion under o
 - **People of a company.** The `Company` relation on People lists them, so a company page has no `## People` section.
 - **Last touch.** Maintain this date under the Pages rule when an approved job files a direct exchange, including one on a person's page. For existing data, verify the stored date against the notes before using it. Propose correcting an outdated date in the next write.
 - **Completion dates.** `Completed` holds the date in the To-dos rule. For an older database, propose adding the date property with the next approved write that needs it. Until that property exists, query the checked rows by `Done` alone. A missing completion date needs evidence or their answer.
-- **Reading.** Query open To-dos for daily work. For a recap also query done rows completed in the week and those without a completion date. Find related to-dos and meetings through their own relations, since back-relations include trashed pages. Follow all result pages. If a needed list is incomplete, report the gap and leave the existing recap and tasks intact.
+- **Reading.** Query open To-dos for daily work. For a recap also query checked rows with `Completed` on or before that week's Sunday or empty. Compare these with their recaps as the week playbook says. Find related to-dos and meetings through their own relations, since back-relations include trashed pages. Follow all result pages. If a needed list is incomplete, report the gap and leave the existing recap and tasks intact.
 
 ## Building it
 

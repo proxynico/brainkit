@@ -82,7 +82,7 @@ For “make it a Work brain” or another size, add the missing parts from the s
 
 - `## Mine` holds what they must do. `## Waiting on` holds what someone owes them, written `[[Owner]]: what`. `## Home` holds personal ones.
 - A line links its person or company, carries the due date when the source gives one, and ends with its source: `- [ ] Send the quote to [[Oakridge Foods]] · due 2026-12-03 · [[2026-11-28 Oakridge call]]`.
-- Update an existing line for the same owner and promise. When the source confirms completion, tick it and add `· done YYYY-MM-DD` before its source link, using the day the work finished. When the day is unknown, leave it undated. Reopening clears the completion date.
+- Update an existing line for the same owner and promise. When the source confirms completion, tick it and add `· done YYYY-MM-DD` using the day the work finished. Keep the promise's source and link the evidence of completion last. When the day is unknown, leave it undated. Reopening clears the completion date.
 - A company's next step is its earliest open line in `todo.md` linking it or any of its `## People`, in any section, with undated lines last. Nothing else records a next step.
 
 **Calls.** A lasting decision they make, such as "we never deliver without a deposit", is proposed in the approval list as a plain rule in the `company/` note for its subject, created as the note playbook says when missing, or in `me/about.md` when it is personal. Date the decision when the source gives the day, including a decision made in this chat today. For an existing rule of unknown age, label the date you recorded it.

@@ -4,7 +4,7 @@ One week's recap, the done to-dos cleared, and a check of the notes. A week runs
 
 ## 1. Gather
 
-Read the week's daily notes, meetings, Timeline entries and dated Calls in the handbook and About me. Read open and completed to-dos and the existing recap for that week.
+Read the week's daily notes, meetings, Timeline entries and dated Calls in the handbook and About me. Read open and completed to-dos and the existing recap for that week. Check older recaps for completions still in the list, matching the promise, its owner and sources.
 
 **Done when** you have read every daily note and meeting note of the week.
 
@@ -14,9 +14,9 @@ Draft the recap from the weekly template. It is their own record, so it lists to
 
 - **What happened.** By company, project or part of life, three lines at most each.
 - **Decided.** Decisions made that week, one line each. An older rule first recorded this week belongs under What happened.
-- **Done.** Keep entries already filed for this week. Add each newly found completion in its Monday–Sunday dates once, with its source. For an undated tick, use a source that says when the work finished or ask. Its due date, original promise and last edit do not date its completion. Leave unresolved ticks in place.
+- **Done.** File each completion through this Sunday once, in the week the work finished, including older weeks already recapped. Keep existing entries. Link the evidence that it finished. For an undated tick, check the notes and earlier recaps before asking. Leave an already filed item alone unless you can verify its exact day. Group historical ticks without evidence as unresolved in the Report. Ask about recent unfiled ticks once; if they skip one, leave it pending and revisit only on new evidence or request. A due date, promise or last edit cannot establish completion.
 - **Open.** As of today: to-dos due in the next seven days, to-dos overdue, and how many carry no date.
-- **Noticed.** At most three things that came up on more than one day of their dumps, each with the days. Leave the section empty when nothing did.
+- **Noticed.** At most three things that came up on more than one day's journal, including sorted text under `## Filed`, each with the days. Leave the section empty when nothing did.
 
 **Done when** each line links its source, and first mentions link to existing pages under the Pages rule.
 
@@ -41,8 +41,8 @@ Send the draft recap, then one list under Approval. Each fix is its own numbered
 
 ## 5. Write
 
-1. **Recap.** Update the existing `weeks/<week>.md` or create it. Read back Done and its sources.
-2. **To-dos.** In the folder, remove only approved, still-ticked items whose completion you verified in that week's recap. In Notion, keep the rows.
+1. **Recap.** Update or create the requested recap and each earlier recap gaining an approved Done line. Read each back with its sources.
+2. **To-dos.** Save each newly established completion date and its evidence on the approved to-do. In the folder, remove only approved, still-ticked items verified in the correct recap. In Notion, retain the dated rows. If the person supplies the only evidence, record their dated confirmation in the daily note and link it before clearing the task.
 3. **Fixes** they approved.
 
 **Done when** the recap retains every verified completion once and the Report names what was filed or left unresolved.
