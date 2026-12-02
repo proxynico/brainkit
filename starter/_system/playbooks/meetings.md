@@ -21,7 +21,7 @@ For each recorded meeting, read its transcript. When their Granola plan gives no
 
 - **Title and date.** Use `YYYY-MM-DD <who or what it was about>`, dated when it started (today if unknown). Keep a supplied start time beside With. For a different meeting with an occupied title, add the topic or start time as `HH-MM`, then a number if needed. Keep both notes.
 - **With.** Everyone there, each linked to their page and company. Correct each name against the pages and their `aliases`. A name that matches nothing is a question in step 3, with your best reading as its default.
-- **Summary.** Three to five lines: what the meeting was for and where it ended.
+- **Summary.** In up to five lines, say what the meeting was for and where it ended, as far as the source shows.
 - **Decided.** One line per decision, with who made it.
 - **Notes.** The substance by topic, with each figure as it was spoken.
 
