@@ -12,3 +12,5 @@ type: me
 ## The question I want answered each morning
 
 ## How to work with me
+
+## How I write
