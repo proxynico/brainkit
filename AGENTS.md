@@ -10,7 +10,7 @@ brainkit is the starter brain Nico gives friends, family and employees: one pers
 
 ## Working rules
 
-- The kit stays small: one rules file, one playbook per job, no code, no always-on machine, no account beyond the AI plan, Granola, and Obsidian or Notion. A new playbook or rule needs a failure seen in a trial run or Nico's decision.
+- The kit stays small: one rules file, one playbook per job, no code, no always-on machine, no account beyond the AI plan, Granola, Obsidian or Notion, and the email and calendar the person already uses. A new playbook or rule needs a failure seen in a trial run or Nico's decision.
 - The reader's agent has only `starter/`. Nothing in it names Nico, a company, a machine, a path or a tool of his. Examples use the made-up Oakridge Foods, Northwind Lines and Sarah Miller.
 - Each meaning has one home in `starter/`: shared rules in its `AGENTS.md`, a job's steps in its playbook, a note's shape in its template.
 - A change to what a person says or sees, such as a Jobs row, a folder or a setup step, updates the guide page in the same pull request.
