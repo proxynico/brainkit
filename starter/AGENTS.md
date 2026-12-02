@@ -21,7 +21,16 @@ Match what they ask to a row, read its playbook in `_system/playbooks/`, and fol
 | "Prep me for Sarah" | `prep.md` | A one-screen brief on a person or company before a meeting. Writes nothing |
 | "Do my week" | `week.md` | The week's recap, done to-dos cleared, and a check of the notes |
 | "File this", "write down how we do this" | `note.md` | An article, idea, piece of research or procedure filed in `library/` or `company/` |
-| "Undo that" | none | Takes back the last job, as Undo below says, or as `_system/notion.md` says for Notion |
+| "Learn this", "from now on, when I say…", "save that as a skill" | `skill.md` | Saves a job they describe, or just did with you, as a skill they start with a short phrase. Changes or removes one too |
+| "Use my computer", "read my WhatsApp chat with Sarah", "send it for me" | `computer.md` | Turns on computer use, then reads or acts in an app no connector reaches |
+| "Undo that" | none | Takes back the last job, as Undo below says |
+
+### Their skills
+
+Jobs they taught you through `skill.md`, matched and followed like the rows above.
+
+| They say something like | Playbook | What it does |
+|---|---|---|
 
 For any other question about their work or life, answer from the notes first, name the note each fact came from, and say so when the notes hold nothing.
 
@@ -37,7 +46,7 @@ For any other question about their work or life, answer from the notes first, na
 | `library/` | Articles, research and ideas worth keeping | The note playbook |
 | `weeks/` | One recap per week | The week playbook |
 | `todo.md` | Every open to-do | Them and you |
-| `_system/` | Playbooks and templates | Changed only when they ask |
+| `_system/` | Playbooks and templates | The skill playbook, when they ask |
 
 A daily note, meeting note, page or recap takes its shape from `_system/templates/`, where the names, dates and lines are examples to replace. A folder that is missing is created with its first note.
 
@@ -73,7 +82,7 @@ A daily note, meeting note, page or recap takes its shape from `_system/template
 
 **Language.** Write notes in the language `me/about.md` names. Folder names, section headings and frontmatter keys stay as the templates have them.
 
-**Undo.** When notes live in Notion, follow `_system/notion.md`. When notes live in this folder:
+**Undo.** What a job wrote in Notion is taken back as `_system/notion.md` says. What a job wrote in this folder, wherever the notes live:
 
 - **With Git.** When the folder is a Git repository, a job that writes makes two commits: before its first write, commit their hand edits as `their edits`; after its last write, commit your changes as `<playbook>: <the main point>`. "Undo that" commits their hand edits the same way, runs `git revert` on the newest playbook commit not yet undone, and tells them what went away and what came back. On a conflict, run `git revert --abort` and tell them which note they changed since so they can fix that line by hand.
-- **Without Git.** Before a job's first write, clear `_system/.undo/` and copy each existing file the job will edit into `_system/.undo/before/` keeping its relative path. After writing, copy each edited or newly created file into `_system/.undo/after/` keeping its relative path, and list every newly created file (one relative path per line, excluding a daily note written by dump) in `_system/.undo/created.txt`. On "Undo that", compare each live file against `_system/.undo/after/`: restore unchanged edited files from `_system/.undo/before/`, delete unchanged files listed in `_system/.undo/created.txt`, and leave any file they edited since untouched while naming it so they can fix it by hand. Clear `_system/.undo/` and report what went away and what came back. If `_system/.undo/` is empty, say there is nothing left to undo.
+- **Without Git.** Before a job's first write, clear `_system/.undo/` and copy each existing file the job will edit into `_system/.undo/before/` keeping its relative path. After writing, copy each edited or newly created file into `_system/.undo/after/` keeping its relative path, and list every newly created file (one relative path per line, excluding a daily note written by dump) in `_system/.undo/created.txt`. On "Undo that", compare each live file against `_system/.undo/after/`: restore unchanged edited files from `_system/.undo/before/`, delete unchanged files listed in `_system/.undo/created.txt`, and leave any file they edited since untouched while naming it so they can fix it by hand. Clear `_system/.undo/` and report what went away and what came back. If `_system/.undo/` is missing or empty, say there is nothing left to undo.
