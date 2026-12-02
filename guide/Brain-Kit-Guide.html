@@ -169,16 +169,16 @@ code{font:var(--row) var(--mono);color:var(--fg)}
       <li><span class="n">1</span><span class="d"><b>Unzip Brain Kit into Documents</b><small>Windows: right-click <code>brainkit.zip</code>, click <b>Extract All</b>, and move the inner <code>brainkit</code> folder (with <code>START HERE.txt</code>) to Documents. Mac: double-click it.</small></span></li>
       <li><span class="n">2</span><span class="d"><b>Open the folder in Codex</b><small>In ChatGPT, switch to <b>Codex</b>, click <b>Add new project</b> (<code>Ctrl + O</code>), and pick <code>brainkit</code>.</small></span></li>
       <li><span class="n">3</span><span class="d"><b>Connect Notion</b><small>Open <b>Settings → Plugins</b> (or <b>Apps / Connectors</b>), find <b>Notion</b>, click <b>Install / Connect</b>, and sign in. Install Notion on your phone to read your notes anywhere.</small></span></li>
-      <li><span class="n">4</span><span class="d"><b>Type "set me up"</b><small>Codex asks 3 short questions, shows a short list of what it will build, and sets up your Brain in Notion once you say yes.</small></span></li>
+      <li><span class="n">4</span><span class="d"><b>Type "set me up"</b><small>Codex asks where your notes live and how big to start, then 3 short questions. It shows what it will build and sets up your Brain in Notion once you say yes.</small></span></li>
     </ul>
 
     <div class="chat" aria-label="Example of the first chat">
       <div class="me">set me up</div>
-      <div class="ai">1. Notion (recommended) or Obsidian?</div>
-      <div class="me">Notion.</div>
+      <div class="ai">Where should your notes live: Notion (recommended) or Obsidian? How big to start: Basic (recommended), Personal, or Work?</div>
+      <div class="me">Notion, basic.</div>
       <div class="ai">Notion is ready. Three quick questions: 1. Name and language. 2. Your days and key people. 3. What to stay on top of.</div>
-      <div class="me">Mark, English, work and home. I supply bakeries, mostly working with Sarah at Oakridge...</div>
-      <div class="ai">I will create in Notion: About me, Today's note, Sarah Miller, Oakridge Foods, and 1 to-do. Go ahead?</div>
+      <div class="me">Mark, English. I supply bakeries, mostly working with Sarah at Oakridge...</div>
+      <div class="ai">I will create in Notion: About me, Today's note, Sarah Miller, and 1 to-do. Go ahead?</div>
       <div class="me">Yes</div>
       <div class="ai">Done. Open your Brain in Notion here. Ready for a 2-minute dump?</div>
     </div>
@@ -243,23 +243,24 @@ code{font:var(--row) var(--mono);color:var(--fg)}
 <div class="cols">
   <section>
     <h2>What you get</h2>
-    <p class="grp">Personal</p>
+    <p class="sub">You pick a size at setup. It grows when you ask, like "add meetings" or "make it a Work brain".</p>
+    <p class="grp">Basic</p>
     <div class="tiles">
       <div><b>About me</b>Who you are, what matters this year, and how you like replies.</div>
       <div><b>Daily</b>One note per day with your focus and dumps.</div>
-      <div class="w"><b>Library</b>Articles, ideas, and research worth keeping.</div>
-    </div>
-    <p class="grp">People and work</p>
-    <div class="tiles">
+      <div><b>To-dos</b>Mine, Waiting on others, and Home, all in one list.</div>
       <div><b>People</b>One page per person you deal with.</div>
+    </div>
+    <p class="grp">Personal adds</p>
+    <div class="tiles">
+      <div><b>Library</b>Articles, ideas, and research worth keeping.</div>
+      <div><b>Weeks</b>One weekly recap of what happened and what finished.</div>
+    </div>
+    <p class="grp">Work adds</p>
+    <div class="tiles">
       <div><b>Companies</b>One page per company, with a follow-up board if you track clients.</div>
       <div><b>Meetings</b>One note per meeting, with decisions and promises.</div>
-      <div><b>Company handbook</b>Prices, terms, and rules (skipped for personal-only setups).</div>
-    </div>
-    <p class="grp">Shared</p>
-    <div class="tiles">
-      <div><b>To-dos</b>Mine, Waiting on others, and Home, all in one list.</div>
-      <div><b>Weeks</b>One weekly recap of what happened and what finished.</div>
+      <div class="w"><b>Company handbook</b>Your prices, terms, and rules.</div>
     </div>
   </section>
 

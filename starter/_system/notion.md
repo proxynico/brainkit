@@ -28,9 +28,11 @@ When `_system/store.md` says `store: notion`, every note lives in Notion under o
 
 ## Building it
 
-Setup creates the page Brain, private, at the top of their workspace. Inside it, it creates each page and database from the table above (skip `Company handbook` if their brain is personal only), with the properties above and each relation shown on both sides (`People`, `To-dos`, `Meetings`).
+Setup creates the page Brain, private, at the top of their workspace. Inside it, it creates About me and the page or database of each part in use, with the properties above. A relation waits until both of its databases exist, and is then created and shown on both sides (`People`, `To-dos`, `Meetings`).
 
-Then set three views where the connector supports view edits (change each database's first table view for Open and Check in, and add Pipeline as a second view since Notion cannot turn a default table view into a board):
+Adding a part later builds its page or database the same way, with the relations to and from it and its views below.
+
+Then set the views of the databases you built, where the connector supports view edits (change each database's first table view for Open and Check in, and add Pipeline as a second view since Notion cannot turn a default table view into a board):
 
 - To-dos, **Open**: first view, a table of rows not done, grouped by `List`, sorted by `Due`.
 - Companies, **Check in**: first view, a table sorted by `Last touch`, oldest first.
@@ -40,7 +42,7 @@ If the connector cannot create or edit a view's type, filter, grouping or sort, 
 
 Setup then removes `.obsidian/`, `me/about.md` (and `me/` when empty), and `todo.md` from this folder, and adds `brain: <URL>` in `_system/store.md`.
 
-**Done when** every required page and database exists under Brain, Brain's link is saved in `_system/store.md`, and each view is either verified or named in the Report.
+**Done when** About me and the page or database of every part in use exist under Brain, Brain's link is saved in `_system/store.md`, and each view is either verified or named in the Report.
 
 ## Undo
 
