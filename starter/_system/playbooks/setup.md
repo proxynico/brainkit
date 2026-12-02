@@ -32,7 +32,7 @@ Look among your tools for each connector below, then send one message: what is a
 
 Email and calendar are theirs to skip: take a skip at once and go on. When their app lists no connector for their mail, say so and go on.
 
-For Obsidian, check whether local history is available. On Mac check `xcode-select -p` before running Git; on Windows or Linux check `git --version`. Without Git, the Undo rule uses file copies.
+For Obsidian, check whether local history is available. On Mac check `xcode-select -p` before running Git; on Windows or Linux check `git --version`. Without Git, silently use the Undo rule's file copies and carry on.
 
 **Done when** Notion is connected if they chose it, and email and calendar are each connected or skipped.
 
