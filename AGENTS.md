@@ -32,6 +32,7 @@ Branch from `main` and open a pull request. `ci` must pass, and merges are squas
 ```sh
 work=$(mktemp -d /tmp/brainkit.XXXXXX)
 cp -R starter "$work/brainkit"
+mkdir -p "$work/brainkit/daily" # Obsidian needs its destination before the first daily note
 (cd "$work" && zip -qr brainkit.zip brainkit -x '*.DS_Store')
 ~/bin/sudx-up "$work/brainkit.zip"
 ~/bin/sudx-up guide/Brain-Kit-Guide.html
