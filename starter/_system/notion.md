@@ -54,7 +54,7 @@ Git does not reach Notion. Before a job's first write to Notion, note the time. 
 
 1. Read each changed page as it was at the noted time, through the connector's version tools.
 2. Edit the page back to that: each property the job set, and each line it added, changed or removed. Leave what they changed themselves since.
-3. For a dump, keep the daily note and put that job's words back under `## Dump` once, including chat or recorded text first saved by the job. Preserve other pending and filed entries.
+3. For a dump, keep the daily note and put that job's words back under `## Dump` once, including chat or recorded text first saved by the job. Keep a recording's link and start time with its restored words. Preserve other pending and filed entries.
 4. List the other pages the job created and ask them to confirm moving those to Trash.
 
 For a page you cannot read back, name it and tell them to open its version history in Notion.

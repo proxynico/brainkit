@@ -4,8 +4,8 @@ A dump is the person thinking out loud: their journal, personal and work alike. 
 
 A dump arrives one of three ways:
 
-- **Recorded.** A Granola note whose title starts with "Dump". Match its link in `## Filed`; older entries use the start time on the recording date.
-- **Typed.** `## Dump` holds text waiting to be sorted. Keep it in their words and skip step 2. Older notes mix filed and new text below a bold time. Check existing tasks and notes. If the boundary is unclear, quote the possible new passage and ask which words to process. Move the confirmed old text to `## Filed` on approval.
+- **Recorded.** A Granola note whose title starts with "Dump". Match its link in the daily note. Under `## Filed`, skip it. Under `## Dump`, reuse that pending passage exactly once, keeping any hand edits. For old entries without links, use the recording date and start time.
+- **Typed.** `## Dump` holds text waiting to be sorted. Keep it in their words and skip step 2. Older notes mix filed and new text below a bold time. A matching filed task or fact is evidence the corresponding words were sorted. A bold time alone does not settle new handwriting beneath it. In a read-only count, exclude confirmed old text and name uncertain passages separately. When sorting, ask which unclear words are new and move confirmed old text to `## Filed` on approval.
 - **In the chat.** Text they paste or dictate after asking you to process it.
 
 ## 1. Fetch
@@ -48,7 +48,7 @@ Send the list under Approval. The cleaned dump itself needs no approval: they re
 
 ## 5. Write
 
-1. **Daily note.** Start from its template when missing. For a chat or recording, put their cleaned words under `## Dump` first. For local undo, preserve that state as `their edits` in Git or as the daily note's before-copy without Git, even for a new note. Move just the approved passage to `## Filed` with its bold start time (now for typed or chat text) and the recording link when available. Leave other pending text under `## Dump`. Replace Focus only when they gave new priorities.
+1. **Daily note.** Start from its template when missing. For new chat or recorded text, put their cleaned words under `## Dump` first, with the recording link and start time when available. Reuse a matching pending entry. For local undo, preserve that state as `their edits` in Git or as the daily note's before-copy without Git, even for a new note. Move just the approved passage to `## Filed` with its bold start time (now for typed or chat text) and the recording link when available. Leave other pending text under `## Dump`. Replace Focus only when they gave new priorities.
 2. **To-dos, pages, calls and about-them items** they approved, each with the daily note as its source.
 
 **Done when** every approved item is written and the Report is sent.
