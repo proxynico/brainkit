@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">brainkit</title>
+  <desc id="description">A white folder with a mint spark on a green rounded square.</desc>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2F7560"/>
+      <stop offset="1" stop-color="#153A2F"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="23" fill="url(#tile)"/>
+  <path d="M18 31Q18 25 24 25H40L47 32H76Q82 32 82 38V72Q82 78 76 78H24Q18 78 18 72Z" fill="#FFFFFF"/>
+  <path d="M50 40C51.6 49 54 51.4 63 53C54 54.6 51.6 57 50 66C48.4 57 46 54.6 37 53C46 51.4 48.4 49 50 40Z" fill="#3FBF8F"/>
+</svg>
