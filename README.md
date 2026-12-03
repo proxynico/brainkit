@@ -4,7 +4,7 @@
 
 <h1 align="center">brainkit</h1>
 
-<p align="center"><b>A starter brain for people who aren't technical: open it in Claude or ChatGPT, say "set me up", and it keeps your notes, meetings, contacts and to-dos in Notion or Obsidian.</b></p>
+<p align="center"><b>A starter brain for people who aren't technical, kept by Claude or ChatGPT in Notion or Obsidian.</b></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
