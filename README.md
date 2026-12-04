@@ -20,7 +20,7 @@ A starter brain for people who aren't technical. You download a folder, open it 
 
 ## Get started
 
-You need a Claude or ChatGPT plan. Obsidian (free) is optional, for reading your notes.
+You need a Claude or ChatGPT plan, and a password manager such as 1Password for what stays out of your notes. Good extras: Granola for meetings, Wispr Flow or Hex to talk instead of type, and Obsidian or a Notion copy to read your notes.
 
 1. Download [brainkit.zip](https://files.sudx.io/7BFMO0mF.zip) and unzip it.
 2. Open the `brainkit` folder in Codex (ChatGPT), Claude Cowork or Claude Code.
@@ -42,6 +42,7 @@ The [guide page](https://files.sudx.io/Ez_DMnE8.html) has the full setup steps.
 | "Learn this" | A job you teach once, saved as a skill you start with a short phrase |
 | "Test my quote skill" | A score for a skill, from past jobs where you know the right answer |
 | "Schedule my mornings" | A briefing each morning and a nightly review that learns from your day |
+| "Send my brain to Notion" | A copy of your notes to read on your phone or share |
 | "Undo that" | The last job, taken back |
 
 [starter/skills/](starter/skills) holds every job.

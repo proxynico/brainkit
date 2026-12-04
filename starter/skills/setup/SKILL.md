@@ -14,13 +14,14 @@ Look among your tools for each connector below, then send one message: what is a
 |---|---|
 | Email: Gmail or Outlook | You read their sent mail to learn how they write, who they deal with and what they owe, so they type less now. Later, prep, write and the morning briefing read it too |
 | Calendar: Google Calendar or Outlook | Their meetings in the morning briefing |
-| Granola | Checked silently. When it is connected, read the title of their latest note to confirm it works. When it is not, say nothing now |
+| Granola | Their recorded meetings and spoken dumps, filed for them. When it is connected, read the title of their latest note to confirm it works |
+| Notion | A copy of their notes in Notion, to read on their phone or share. Optional |
 
-Email and calendar are theirs to skip: take a skip at once and go on. When their app lists no connector for their mail, say so and go on.
+Each connector is theirs to skip: take a skip at once and go on. When their app lists no connector for their mail, say so and go on.
 
 Check whether local history is available: on Mac `xcode-select -p` before running Git; on Windows or Linux `git --version`. With Git and no repository in this folder, run `git init`, set a missing name or email locally to `Brain` or `brain@localhost`, and commit the starter as `start`. Without Git, silently use the Undo rule's file copies.
 
-**Done when** email and calendar are each connected or skipped, and history is set up or skipped.
+**Done when** each connector is connected or skipped, and history is set up or skipped.
 
 ## 2. Investigate
 
@@ -72,7 +73,7 @@ Write without asking, under Act, then report:
   3. "Test my <that job> skill"
   4. "Schedule my mornings"
 
-Read back what you wrote. Only then remove `setup: pending` from `me.md`, and commit in Git as `setup: <their name>'s brain`.
+Read back what you wrote. Only then remove `setup: pending` from `me.md`, and commit in Git as `setup: <their name>'s brain`. When Notion is connected, then follow the notion skill.
 
 **Done when** every item above is written once, and the pending marker is gone.
 
@@ -80,7 +81,7 @@ Read back what you wrote. Only then remove `setup: pending` from `me.md`, and co
 
 Reply with:
 
-- That they can ask you anything about their notes, and to browse them, open Obsidian (free), choose Open folder as vault, and pick this folder.
+- That they can ask you anything about their notes, and to browse them, open Obsidian (free), choose Open folder as vault, and pick this folder, or open Brain in Notion when they connected it.
 - What you made, by the Report rule, in six lines at most.
 - Three things they can say right away:
   - **"Sort this"**, then type or dictate what is on their mind

@@ -17,7 +17,7 @@ brainkit is the starter brain Nico gives friends, family and employees: one pers
 
 ## Validate
 
-- **Trial run.** Copy `starter/` to a new folder under `/tmp`. Start a fresh agent that reads only that folder's `AGENTS.md`, with no connectors. Script a made-up person through each skill you changed and "undo that". Fix what it had to guess. A changed skill is proven by this run, since nothing else can check it.
+- **Trial run.** Copy `starter/` to a new folder under `/tmp`. Start a fresh agent that reads only that folder's `AGENTS.md`, with no connectors, and for a change to the notion skill a second one with a Notion connector held to one throwaway page, deleted afterwards. Script a made-up person through each skill you changed and "undo that". Fix what it had to guess. A changed skill is proven by this run, since nothing else can check it.
 - **Guide page.** Run design-html's phone check on the page and read each screen.
 - `git diff --check` before committing.
 
