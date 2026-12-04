@@ -18,8 +18,6 @@
 
 A starter brain for people who aren't technical. You download a folder, open it in the Claude or ChatGPT desktop app, and type "set me up". From then on the AI keeps your notes current: your days, your meetings, the people and companies you work with, and one to-do list. It learns how you write and what you like, saves each job you teach it as a skill, tests those skills, and can brief you every morning.
 
-Its shape follows Greg Isenberg's guide to [getting dangerously good with AI agents](https://x.com/gregisenberg/status/2128546860163879229): a memory folder, skills, tests, taste and schedules, in plain files you own.
-
 ## Get started
 
 You need a Claude or ChatGPT plan, and Obsidian (free) to read your notes.
