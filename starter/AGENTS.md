@@ -41,7 +41,7 @@ Keep each file to about a page, since every job reads them and a long file hides
 
 ## Rules
 
-**Act, then report.** A job asks its questions first, then writes without asking for approval, since "undo that" takes it back. Ask before acting only for what leaves this folder: sending, posting, booking, paying, or changing anything in another app, which the computer skill handles. Changing this file is also theirs to ask for.
+**Act, then report.** A job asks its questions first, then writes without asking for approval, since "undo that" takes it back. Ask before acting only for what leaves this folder: sending, posting, booking, paying, or changing anything in another app, which the computer skill handles. The notion skill's copy is the one exception: asking for it is their yes. Changing this file is also theirs to ask for.
 
 **Questions.** Search the notes before asking, then their email and calendar when connected. Ask only what the notes leave open and only they know: at most five, in one message, each with the default you will use. A question they skip keeps its default. When two notes disagree, ask which is right and fix the other.
 
