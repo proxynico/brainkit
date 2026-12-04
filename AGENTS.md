@@ -4,20 +4,20 @@ brainkit is the starter brain Nico gives friends, family and employees: one pers
 
 ## Read when
 
-- **Changing what the person's agent does:** read `starter/AGENTS.md` and the playbook you change in `starter/_system/playbooks/`, and Load writing-for-agents. A change to how notes are kept is checked against `starter/_system/notion.md` too, since every rule must hold in both stores.
+- **Changing what the person's agent does:** read `starter/AGENTS.md` and the skill you change in `starter/skills/`, and Load writing-for-agents.
 - **Changing the guide page:** Load design-html.
-- **Asked how the full setup differs:** the kit is the small version of [outerloop](https://github.com/sudx-io/outerloop), which adds an always-on machine, captured email and chats, a search index and a nightly updater.
+- **Asked how the full setup differs:** the kit is the small version of [outerloop](https://github.com/sudx-io/outerloop), which adds an always-on machine that runs the scheduled work, captured email and chats, and a search index.
 
 ## Working rules
 
-- The kit stays small: one rules file, one playbook per job, no code, no always-on machine, no account beyond the AI plan, Granola, Obsidian or Notion, and the email and calendar the person already uses. A new playbook or rule needs a failure seen in a trial run or Nico's decision.
+- The kit stays small: one rules file, one skill per job, plain files, no code, no always-on machine, no account beyond the AI plan, Granola, Obsidian, and the email and calendar the person already uses. A new skill or rule needs a failure seen in a trial run or Nico's decision.
 - The reader's agent has only `starter/`. Nothing in it names Nico, a company, a machine, a path or a tool of his. Examples use the made-up Oakridge Foods, Northwind Lines and Sarah Miller.
-- Each meaning has one home in `starter/`: shared rules in its `AGENTS.md`, a job's steps in its playbook, a note's shape in its template.
-- A change to what a person says or sees, such as a Jobs row, a folder or a setup step, updates the guide page in the same pull request.
+- Each meaning has one home in `starter/`: shared rules in its `AGENTS.md`, a job's steps in its skill, a note's shape in its template.
+- A change to what a person says or sees, such as a skill's phrase, a folder or a setup step, updates the guide page in the same pull request.
 
 ## Validate
 
-- **Trial run.** Copy `starter/` to a new folder under `/tmp`. Start a fresh agent that reads only that folder's `AGENTS.md`, with no connectors, and for a change that touches Notion a second one with a Notion connector held to one throwaway page. Script a made-up person through each playbook you changed and "undo that". Fix what it had to guess. A changed playbook is proven by this run, since nothing else can check it.
+- **Trial run.** Copy `starter/` to a new folder under `/tmp`. Start a fresh agent that reads only that folder's `AGENTS.md`, with no connectors. Script a made-up person through each skill you changed and "undo that". Fix what it had to guess. A changed skill is proven by this run, since nothing else can check it.
 - **Guide page.** Run design-html's phone check on the page and read each screen.
 - `git diff --check` before committing.
 

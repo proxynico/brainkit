@@ -3,4 +3,5 @@ Brain Kit
 You don't need to edit any of these files.
 1. Open this folder in Codex (ChatGPT) or in Claude Cowork or Code on your computer.
 2. Type: Read AGENTS.md and set me up.
-3. Choose Notion for online notes or Obsidian for local files. Connect the apps you want when asked.
+3. Connect your email and calendar when asked, then answer a few questions.
+4. In Obsidian, choose Open folder as vault and pick this folder to read your notes.

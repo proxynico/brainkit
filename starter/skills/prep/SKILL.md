@@ -1,11 +1,15 @@
+---
+name: prep
+description: A one-screen brief on a person, company or project before a meeting. Writes nothing. Use when they say "prep me for Sarah" or "brief me on Oakridge".
+---
 # Prep
 
-A one-screen brief on a person or company before a meeting. It writes nothing.
+A one-screen brief on a person, company or project before a meeting. It writes nothing.
 
 ## Read
 
-- The page of the person or company they name, found by name or `aliases`. When nothing matches, say so and ask which they mean.
-- For a person, their company's page. For a company, the pages of its `## People`.
+- The page of the person, company or project they name, found by name or `aliases`. When nothing matches, say so and ask which they mean.
+- For a person, their company's page. For a company, the pages of its `## People`. For a project, the pages it links.
 - The three newest notes in `meetings/` that link them.
 - Every open line in `todo.md` that links the person or their company.
 - Their last five emails with them, when an email connector is available.
