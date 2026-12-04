@@ -26,7 +26,7 @@ Check whether local history is available: on Mac `xcode-select -p` before runnin
 
 With email connected, read their sent mail of the last 30 days, newest first and 40 messages at most, with the replies in those threads. Bring back:
 
-- **How they write:** four to six lines on length, how they open and sign off, how formal, words they use and never use, and the language for each kind of reader, with three to five of their own sentences that show it best.
+- **How they write**, described as the write skill's step 1 says.
 - **Who they deal with:** the three to five people they wrote to most, each with the company and role a signature or address shows, and one line on what they are dealing with.
 - **What is open:** each promise they made, and each thing they asked for, that its thread does not show done, with its date. Five at most, newest first.
 - **Who they are:** their name, the language they write in, what their work is, and what they sell and at what price or terms, as the mail shows it.
