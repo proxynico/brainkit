@@ -33,4 +33,4 @@ A scheduled run of this skill may write under Brain.
 
 ## Undo
 
-A copy changes nothing in this folder. After "undo that" takes back another job, the next copy brings Notion in line.
+"Undo that" after the first copy moves Brain to Trash and takes its link and journal line out of `me.md`, so the next copy starts clean. A later copy only mirrors this folder, so there is nothing to take back: after "undo that" takes back another job, the next copy brings Notion in line.
