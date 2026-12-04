@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
 <title>Brain Kit</title>
 <link rel="icon" href="https://files.sudx.io/icons/default.svg">
 <link rel="apple-touch-icon" href="https://files.sudx.io/icons/default-180.png">
@@ -13,7 +14,9 @@
 --title:32px;--head:20px;--body:16px;--row:14px;--label:14px;--eyebrow:12px;--tight:-0.04em;--edge:24px;--gap:16px;--section:40px}
 @media (min-width:900px){:root{--title:48px;--tight:-0.05em;--gap:24px;--section:64px}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:var(--body)/1.5 var(--sans);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:var(--body)/1.5 var(--sans);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+summary,.tabs label,.get{touch-action:manipulation}
+.tabs label{user-select:none;-webkit-user-select:none}
 main{max-width:1200px;margin:0 auto;padding:var(--edge) var(--edge) var(--section)}
 h1{font-size:var(--title);font-weight:600;line-height:1.1;letter-spacing:var(--tight);margin:0 0 8px}
 h2{font-size:var(--head);font-weight:600;line-height:1.4;letter-spacing:-0.02em;margin:var(--section) 0 12px}
@@ -23,13 +26,14 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--clay);outline-offs
 .sub{color:var(--mute);font-size:var(--label);font-weight:500;line-height:1.45}
 .hero,.cols{display:grid;grid-template-columns:1fr;gap:var(--gap)}
 @media (min-width:900px){
-  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:start}
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:center}
   .cols{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;margin-top:var(--section)}
   .cols h2:first-child{margin-top:0}
 }
 .get{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;margin:16px 0 8px;padding:12px 16px;border-radius:6px;background:var(--fg);color:var(--bg);text-decoration:none;font-size:var(--row);font-weight:600}
 .get span{font:500 var(--row) var(--mono)}
 .get:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
+@media (hover:hover) and (pointer:fine){.tabs label:hover{color:var(--fg)}}
 figure{margin:0}
 svg{display:block;width:100%;max-width:520px;height:auto}
 svg text{fill:var(--fg);font:15px var(--sans)}
@@ -61,7 +65,7 @@ svg .g{fill:var(--green)}
 .tiles b{display:block;color:var(--fg);font-weight:600;margin-bottom:4px}
 .tiles .w{grid-column:1/-1}
 .grp{font:500 var(--eyebrow)/1.3 var(--mono);text-transform:uppercase;color:var(--mute);margin:24px 0 8px}
-.grp:first-of-type{margin-top:0}
+h2+.grp{margin-top:0}
 details{margin:12px 0 0;font-size:var(--row);line-height:1.5;color:var(--soft)}
 summary{cursor:pointer;padding:10px 0;min-height:44px;line-height:24px;color:var(--fg);font-weight:500}
 details p{margin:4px 0 10px}
@@ -143,7 +147,7 @@ code{font:var(--row) var(--mono);color:var(--fg)}
       <li><span class="d"><b>Your email and calendar (optional)</b><small>Gmail or Outlook. Your AI reads your sent mail to learn how you write, who you deal with, and what you owe, so you type less.</small></span><span class="v">yours</span></li>
       <li><span class="d"><b>1Password</b><small>For your passwords, card numbers, and IDs, which never go in your notes. Windows, Mac, and phones (<a href="https://1password.com" target="_blank" rel="noopener noreferrer">1password.com</a>).</small></span><span class="v">from $2.99/mo</span></li>
     </ul>
-    <p class="grp" style="margin-top:24px">Good extras</p>
+    <p class="grp">Good extras</p>
     <ul class="rows">
       <li><span class="d"><b>Granola</b><small>Records your meetings and spoken dumps, so they file themselves. Windows, Mac, and phones (<a href="https://www.granola.ai" target="_blank" rel="noopener noreferrer">granola.ai</a>).</small></span><span class="v">free or $14/mo</span></li>
       <li><span class="d"><b>Wispr Flow</b><small>Talk instead of type, in any app. Windows, Mac, iPhone, and Android (<a href="https://wisprflow.ai" target="_blank" rel="noopener noreferrer">wisprflow.ai</a>).</small></span><span class="v">free or $15/mo</span></li>
@@ -289,14 +293,14 @@ code{font:var(--row) var(--mono);color:var(--fg)}
       <li><span class="d"><b>It does the job, then tells you</b><small>Your AI asks what only you know, then saves and lists what went where. AI can mishear a name, so read the list. "Undo that" takes it back.</small></span></li>
       <li><span class="d"><b>It asks before anything leaves</b><small>Sending, paying, booking, or anything in another app waits for your yes.</small></span></li>
       <li><span class="d"><b>Correct it once</b><small>"I never say that." "Shorter." It saves the correction where the next job reads it.</small></span></li>
-      <li><span class="d"><b>Personal stays personal</b><small>Health, family, and feelings stay in your daily note and weekly recap, never on a work page.</small></span></li>
+      <li><span class="d"><b>Schedules need your computer on</b><small>The morning briefing and nightly review run only while your computer is awake and the app is open.</small></span></li>
     </ul>
   </section>
   <section>
-    <h2>Your files</h2>
+    <h2>Privacy and files</h2>
     <ul class="rows">
+      <li><span class="d"><b>Personal stays personal</b><small>Health, family, and feelings stay in your daily note and weekly recap, never on a work page.</small></span></li>
       <li><span class="d"><b>Keep secrets out of notes</b><small>Notes your AI opens are sent to OpenAI or Anthropic. Keep passwords, card numbers, and IDs in 1Password.</small></span></li>
-      <li><span class="d"><b>Schedules need your computer on</b><small>The morning briefing and nightly review run only while your computer is awake and the app is open.</small></span></li>
       <li><span class="d"><b>Your files outlast the app</b><small>Notes, skills, and tests are plain files. When a better AI app comes along, open the same folder in it.</small></span></li>
       <li><span class="d"><b>Phone and backup</b><small>Notes stay on your computer, with a history of each change. iCloud, Obsidian Sync, or the Notion copy puts them on your phone.</small></span></li>
     </ul>
