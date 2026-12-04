@@ -1,3 +1,7 @@
+---
+name: meetings
+description: Turns recorded or pasted meetings into meeting notes, lines on the pages of who was there, and to-dos. Use when they say "process my meetings", "file this meeting", or paste meeting notes.
+---
 # Meetings
 
 Turns recorded or pasted meetings into meeting notes, lines on the pages of who was there, and to-dos.
@@ -28,22 +32,22 @@ For each recorded meeting, read its transcript. When their Granola plan gives no
 Then list what leaves the note:
 
 - **To-dos.** Each promise with its owner and the date given, and each to-do the meeting shows is done, under the To-dos rule. A promise with no clear owner stays in the note.
-- **Pages.** What the meeting changes for each person or company it was mainly about, under the Pages rule.
-- **New pages.** A person or company the Pages rule gives a page.
-- **Calls.** A lasting decision of theirs, proposed as the Calls rule says.
+- **Pages.** What the meeting changes for each person, company or project it was mainly about, under the Pages rule.
+- **New pages.** A person, company or project the Pages rule gives a page.
+- **Decisions.** A lasting decision of theirs, under the Decisions rule.
 
 **Done when** every meeting they took has a draft and its list.
 
-## 3. Approve
+## 3. Ask
 
-For each meeting, send its Summary and Decided, then one list under Approval.
+Send the questions the drafts left open, under Questions. With none, go straight on.
 
-**Done when** they have said yes.
+**Done when** they have answered, or there was nothing to ask.
 
 ## 4. Write
 
 1. **Meeting note** at `meetings/<title>.md`, with its Granola ID in `recording:` once matched, even if the original note was pasted. A paste without an ID leaves the existing value alone.
 2. **Daily note** of that date, created from its template when missing: one line linking the meeting under `## Meetings`.
-3. **To-dos, pages and calls** they approved, each with the meeting note as its source.
+3. **To-dos, pages and decisions** from the list, each with the meeting note as its source.
 
-**Done when** each distinct meeting has its own note and one daily link, each approved follow-up is filed once, and the Report is sent.
+**Done when** each distinct meeting has its own note and one daily link, each follow-up is filed once, and the Report gives each meeting's Summary and Decided.
