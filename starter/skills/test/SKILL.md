@@ -47,7 +47,7 @@ Before the first improve, tell them each round runs every case twice and uses a 
 
 1. Read the failures and pick the most common.
 2. Make one small change to the skill's `SKILL.md` that should fix it. Change nothing in `cases/`, `held/` or `grader.md`, since a test changed to pass proves nothing.
-3. Run step 2 again. Keep the change when the score rose, with Git as `test: <skill>, <the change>`. Otherwise put the old text back.
+3. Run step 2 again. Keep the change when the score rose, otherwise put the old text back. The whole improve run is one job under Undo, so "undo that" takes back every round.
 4. Add a line to `log.md`: the date, the change, the score before and after, kept or undone.
 
 Stop at 95 percent, and when the score is already there, say so and change nothing. Then run `held/` once, when it has cases, the same way, to check the skill got better at the job and not just at these cases.
