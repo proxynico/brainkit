@@ -16,7 +16,7 @@
   <img src="assets/guide.png" width="760" alt="The Brain Kit guide page: you talk or type, the AI sorts it, and it lands in daily notes, to-dos and people pages">
 </p>
 
-A starter brain for people who aren't technical. You download a folder, open it in the Claude or ChatGPT desktop app, and type "set me up". From then on the AI keeps your notes current: your days, your meetings, the people and companies you work with, and one to-do list. It learns how you write and what you like, saves each job you teach it as a skill, tests those skills, and can brief you every morning.
+A starter brain for people who aren't technical. Download a folder, open it in the ChatGPT or Claude desktop app, and type "set me up". The AI then keeps your notes: your days, meetings, people, companies and one to-do list. It learns how you write and what you like, saves each job you teach it as a skill, tests those skills, and can brief you each morning.
 
 ## Get started
 
