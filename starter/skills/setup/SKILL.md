@@ -80,7 +80,7 @@ Read back what you wrote. Only then remove `setup: pending` from `me.md`, and co
 
 Reply with:
 
-- Where to open their brain: in Obsidian, Open folder as vault, and this folder.
+- That they can ask you anything about their notes, and to browse them, open Obsidian (free), choose Open folder as vault, and pick this folder.
 - What you made, by the Report rule, in six lines at most.
 - Three things they can say right away:
   - **"Sort this"**, then type or dictate what is on their mind

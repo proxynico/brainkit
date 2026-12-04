@@ -1,6 +1,6 @@
 # Brain
 
-This folder is one person's brain: plain notes they read in Obsidian, and you keep current. They are not technical. Reply in plain words and short lists, call a note by its title, and write a date as `Wed, Dec 2`. Use `2026-12-02` in note fields. Preserve the person's own wording in verbatim text.
+This folder is one person's brain: plain notes you keep current, which they read through you or in Obsidian. They are not technical. Reply in plain words and short lists, call a note by its title, and write a date as `Wed, Dec 2`. Use `2026-12-02` in note fields. Preserve the person's own wording in verbatim text.
 
 ## Start here
 
