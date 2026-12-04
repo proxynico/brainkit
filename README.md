@@ -4,7 +4,7 @@
 
 <h1 align="center">brainkit</h1>
 
-<p align="center"><b>A starter brain for people who aren't technical, kept by Claude or ChatGPT in plain files you read in Obsidian.</b></p>
+<p align="center"><b>A starter brain for people who aren't technical, kept by Claude or ChatGPT in plain files you own.</b></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
@@ -20,12 +20,12 @@ A starter brain for people who aren't technical. You download a folder, open it 
 
 ## Get started
 
-You need a Claude or ChatGPT plan, and Obsidian (free) to read your notes.
+You need a Claude or ChatGPT plan. Obsidian (free) is optional, for reading your notes.
 
 1. Download [brainkit.zip](https://files.sudx.io/7BFMO0mF.zip) and unzip it.
 2. Open the `brainkit` folder in Codex (ChatGPT), Claude Cowork or Claude Code.
 3. Type: `Read AGENTS.md and set me up.`
-4. In Obsidian, choose Open folder as vault and pick `brainkit`.
+4. Optional: in Obsidian, choose Open folder as vault and pick `brainkit` to read your notes.
 
 The [guide page](https://files.sudx.io/Ez_DMnE8.html) has the full setup steps.
 
