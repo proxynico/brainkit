@@ -41,7 +41,7 @@ Read for these lines and nothing more. The Private rule holds for what you read:
 
 Tell them they can type or tap their mic and talk, and say "enough" at any time. When you investigated, open with what you found in six lines at most, so they can correct it.
 
-Then ask one question at a time and wait for each answer, ten at most. Skip a question your findings answer, and give a finding that answers one in part as its default. In this order:
+Then ask one question at a time and wait for each answer. Skip a question your findings answer, and give a finding that answers one in part as its default. In this order:
 
 1. Their name, and the language they want their notes in.
 2. What fills their days, and the people and companies they deal with most, with a few words on each.
@@ -52,6 +52,7 @@ Then ask one question at a time and wait for each answer, ten at most. Skip a qu
 7. What should never be said about them or their business.
 8. With no email connected: two or three messages they wrote, pasted here.
 9. Anything they owe someone, or wait on, this week.
+10. The weekly job they like least, to make their first skill.
 
 **Done when** they have answered or said enough.
 
@@ -65,10 +66,10 @@ Write without asking, under Act, then report:
 - **`facts.md`**: what they said or their mail showed about what they sell, prices, terms and policies, and under `## Never say` their answer to 7.
 - **A page** for each person and company they named or that their mail showed, from its template: the opening line in their words, `kind` and `stage` only when they track business relationships and said enough to choose, what is true today under `## Now`, and one Timeline line for anything dated.
 - **A to-do** for each thing they owe or wait on.
-- **The first week**, as four to-dos under `## Mine`, one a day from tomorrow, each `- [ ] Say "<phrase>" · due YYYY-MM-DD · [[today's daily note]]`:
-  1. "Learn this", with the weekly job they like least, to teach your first skill
+- **The first week**, as four to-dos under `## Mine`, one each weekday from the next, each `- [ ] Say "<phrase>" · due YYYY-MM-DD · [[today's daily note]]`:
+  1. "Learn this: <their answer to 10>"
   2. "Build my taste"
-  3. "Test my <the skill from step 1>"
+  3. "Test my <that job> skill"
   4. "Schedule my mornings"
 
 Read back what you wrote. Only then remove `setup: pending` from `me.md`, and commit in Git as `setup: <their name>'s brain`.

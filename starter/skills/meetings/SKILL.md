@@ -31,7 +31,7 @@ For each recorded meeting, read its transcript. When their Granola plan gives no
 
 Then list what leaves the note:
 
-- **To-dos.** Each promise with its owner and the date given, and each to-do the meeting shows is done, under the To-dos rule. A promise with no clear owner stays in the note.
+- **To-dos.** Each promise with its owner and the date given, and each to-do the meeting shows is done, under the To-dos rule. A date they agreed to be somewhere is a to-do of theirs. Any other promise with no clear owner stays in the note.
 - **Pages.** What the meeting changes for each person, company or project it was mainly about, under the Pages rule.
 - **New pages.** A person, company or project the Pages rule gives a page.
 - **Decisions.** A lasting decision of theirs, under the Decisions rule.
