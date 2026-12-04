@@ -21,7 +21,7 @@ A test runs a skill on cases where the great answer is already known, and scores
 When `evals/<skill>/` has no cases:
 
 - Gather 10 to 20 real cases of the job from their past work: their sent mail when email is connected, then the notes, then what they paste. Ask for the rest under Questions. At least a third are hard: one they corrected, an odd request, or a case behind a line in the skill's `## Mistakes to avoid`. Easy cases all pass and teach nothing.
-- Move every fifth case to `held/`.
+- With ten or more cases, move every fifth to `held/`. With fewer, hold none back and say the score is rough until more cases come.
 - Write `grader.md`. It opens: "You grade <the job>. You get the input, the output and a great answer. Answer each question PASS or FAIL with one sentence why. When unsure, FAIL." Then three to six yes-or-no questions, each from a failure they have seen: the skill's `## Mistakes to avoid` and `## Before you finish`, and their corrections. Always include "Is every fact and number right against the input?" and "Would they send this without editing?".
 
 **Done when** the cases, `held/` and `grader.md` exist.
@@ -50,7 +50,7 @@ Before the first improve, tell them each round runs every case twice and uses a 
 3. Run step 2 again. Keep the change when the score rose, with Git as `test: <skill>, <the change>`. Otherwise put the old text back.
 4. Add a line to `log.md`: the date, the change, the score before and after, kept or undone.
 
-Stop early at 95 percent. Then run `held/` once, the same way, to check the skill got better at the job and not just at these cases.
+Stop at 95 percent, and when the score is already there, say so and change nothing. Then run `held/` once, when it has cases, the same way, to check the skill got better at the job and not just at these cases.
 
 A scheduled run of this skill may write the skill's `SKILL.md` and `evals/<skill>/`.
 

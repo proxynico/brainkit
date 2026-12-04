@@ -31,7 +31,7 @@ When the same kind of brief is saved a third time, offer to make it a skill.
 1. Give each brief to a fresh helper agent with only the brief and the files it names, when your app has them; otherwise run them one at a time in this chat. A helper gives back its result and writes nothing.
 2. Check each result against the brief's **Check your work**, and as a piece of work under the review skill. A result that fails goes back once with its misses. When it fails again, it waits for them.
 3. Write what the results keep, one brief at a time, under Act, then report. What leaves this folder waits for their yes.
-4. Move each brief to `briefs/done/` with its result under `## Result`.
+4. Add its result under `## Result`, and move a finished brief to `briefs/done/`. A stuck one stays in `briefs/`.
 
 Ask nothing until every brief is done or stuck. Then send one summary: what is done, what failed, and what needs their decision.
 

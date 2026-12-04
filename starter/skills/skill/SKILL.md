@@ -56,7 +56,7 @@ Keep it to a page.
 
 ## 4. Check and write
 
-Write the skill, its examples, the edit or the removal. For a new or changed skill, start a fresh helper agent when your app has them, with only the skill and the example's input, and compare what it gives with the example. When it needed something the file lacks, add that to the file and run again.
+Write the skill, its examples, the edit or the removal. For a new or changed skill, start a fresh helper agent when your app has them, with only the skill, the files it reads, and the example's input, and compare what it gives with the example. When it needed something the file lacks, add that to the file and run again.
 
 Then reply with the result of the run, the steps in plain words, and the phrase that starts it. Follow Undo for the files this job wrote.
 

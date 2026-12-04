@@ -4,7 +4,7 @@ description: Reads the day for corrections, repeats and jobs done by hand, and p
 ---
 # Nightly
 
-The day's lessons, found so they need not remember to teach them. It proposes and changes nothing.
+The day's lessons, found so they need not remember to teach them. On its schedule it only proposes.
 
 ## Read
 
