@@ -6,7 +6,7 @@ brainkit is the starter brain Nico gives friends, family and employees: one pers
 
 - **Changing what the person's agent does:** read `starter/AGENTS.md` and the skill you change in `starter/skills/`, and Load writing-for-agents.
 - **Changing the guide page:** Load design-html.
-- **Asked how the full setup differs:** the kit is the small version of [outerloop](https://github.com/sudx-io/outerloop), which adds an always-on machine that runs the scheduled work, captured email and chats, and a search index.
+- **Asked how the full setup differs:** the kit is the small version of [outerloop](https://github.com/proxynico/outerloop), which adds an always-on machine that runs the scheduled work, captured email and chats, and a search index.
 
 ## Working rules
 
