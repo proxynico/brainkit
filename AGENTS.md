@@ -21,6 +21,10 @@ brainkit is the starter brain Nico gives friends, family and employees: one pers
 - **Guide page.** Run design-html's phone check on the page and read each screen.
 - `git diff --check` before committing.
 
+## Not tested
+
+As of 30 November 2026: Windows, the ChatGPT app, Notion's free plan, Both mode, a live Granola connection, Obsidian since the Notion change, the last Notion undo fixes.
+
 ## Environment
 
 No runtime, package manager, environment variable or deployment. CI's `ci` job runs the secret scan.
