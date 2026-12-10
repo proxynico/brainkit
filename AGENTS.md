@@ -31,7 +31,7 @@ No runtime, package manager, environment variable or deployment. CI's `ci` job r
 
 ## Publish
 
-Branch from `main` and open a pull request. `ci` must pass, and merges are squash only, by sudxhome's [merging.md](https://github.com/sudx-io/sudxhome/blob/main/merging.md). After a merge that changes `starter/` or the guide, publish both from `main` with file-upload, under the same file names so the links people already have keep working:
+Branch from `main` and open a pull request. `ci` must pass, and merges are squash only, by sudxhome's [approvals.md](https://github.com/sudx-io/sudxhome/blob/main/approvals.md). After a merge that changes `starter/` or the guide, publish both from `main` with file-upload, under the same file names so the links people already have keep working:
 
 ```sh
 work=$(mktemp -d /tmp/brainkit.XXXXXX)
